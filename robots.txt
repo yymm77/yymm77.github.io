@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yymm77.github.io/sitemap.xml
+Sitemap: https://yymm77.github.io/seimei-kagaku/sitemap.xml
