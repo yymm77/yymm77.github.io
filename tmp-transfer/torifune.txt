@@ -1,0 +1,85 @@
+<div style="font-family:'Shippori Mincho','Noto Serif JP','游明朝',serif;color:#1a1208;font-size:15px;margin-bottom:12px;">宇宙を読む — 地球を守る技術　四百メートルの流鏑馬</div>
+<div style="background:#f5f1e8;color:#1a1208;font-family:'Shippori Mincho','Noto Serif JP','游明朝',serif;line-height:2.0;font-size:16px;padding:28px 18px;max-width:680px;margin:0 auto;">
+<div style="color:#1a3a5c;font-size:13px;letter-spacing:0.2em;text-align:center;">宇宙を読む — 地球を守る技術</div>
+<div style="color:#1a3a5c;font-size:26px;line-height:1.5;text-align:center;margin-top:8px;"><b>四百メートルの流鏑馬</b></div>
+<div style="color:#8b2e2e;font-size:15px;text-align:center;margin-top:4px;">「みお」分離の朝に聞いた、はやぶさ2と地球防衛の話</div>
+<div style="color:#6b5d45;font-size:13px;text-align:center;margin-top:6px;">2026年12月10日｜論考｜AI・技術</div>
+<hr style="border:0;border-top:2px solid #b8960c;margin:18px 0 24px 0;">
+<div style="margin:0 0 16px;text-align:justify;">今朝（12月10日・木曜日）、JAXAが、日欧の水星探査計画「ベピコロンボ」の水星磁気圏探査機「みお」の分離運用を、ライブで中継しました。6時45分ごろに始まった番組は、2時間近くにわたって、分離を待つ管制の様子と、探査の背景を伝えていました。</div>
+<div style="margin:0 0 16px;text-align:justify;">私の心にいちばん残ったのは、実は「みお」そのものではなく、番組の中で紹介された「はやぶさ2」の運用の場面でした。小惑星のすぐそば、表面から400メートルのところを通り抜けたこと。そして通り過ぎざまに、レーザーでその小惑星までの距離を測ったこと。解説者はそれを、地球防衛の話につなげていました。</div>
+<div style="margin:0 0 16px;text-align:justify;">この記録では、まず「みお」の分離の結果を確かめ、次にはやぶさ2の話を公式の記録で裏づけ、最後に、この技術をどう扱うべきかについての私の考えを記します。</div>
+<div style="background:#1a3a5c;color:#f5f1e8;font-size:17px;letter-spacing:0.1em;padding:10px 14px;margin:34px 0 20px;"><b>第一部　「みお」、ひとり立ちの朝</b></div>
+<div style="margin:0 0 16px;text-align:justify;">「みお」は2018年に打ち上げられ、欧州の水星表面探査機MPOと結合したまま、8年かけて水星へ向かってきました。今朝は、その2機が分かれて、それぞれの軌道で水星を調べ始める節目の日でした。</div>
+<div style="border:1px solid #b8960c;background:#fffdf5;padding:16px 18px;margin:20px 0 26px;">
+<div style="font-size:14px;color:#b8960c;letter-spacing:0.1em;margin-bottom:8px;"><b>事実の確認①　分離の結果</b></div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">ベピコロンボは11月22日（日本時間）に水星周回軌道へ投入されました。日本と欧州の探査機が水星に到達したのは、これが初めてです（JAXA宇宙科学研究所）。投入のときの噴射は予定より早く止まりましたが、分離の計画には影響しないとされていました（アストロアーツ）。</div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">分離の予定時刻は午前7時47分ごろ、地上で確認できるのは8時20分ごろの見込みでした（インプレス・ウォッチ）。JAXAは10日午前、分離を確認したと発表し（共同通信）、NHKも9時27分に、無事に分離されたと伝えています（NHK）。</div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">分離後の「みお」は、水星表面からの高度約590キロから約11,640キロの細長い楕円軌道を、約9.3時間で一周します（インプレス・ウォッチ）。ただし産経新聞は高度の下限を約560キロと伝えており、報道によって数字がそろっていません。どちらが正しいかは、JAXAの正式な発表で確かめる必要があります。</div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">今後は、長さ15メートルのワイヤアンテナ4本を伸ばすなどの準備を経て、来年4月からの科学観測を目指すとされています（時事通信）。</div>
+</div>
+<div style="background:#1a3a5c;color:#f5f1e8;font-size:17px;letter-spacing:0.1em;padding:10px 14px;margin:34px 0 20px;"><b>第二部　四百メートルの流鏑馬</b></div>
+<div style="color:#1a3a5c;font-size:18px;margin:28px 0 10px;padding-left:10px;border-left:5px solid #b8960c;line-height:1.6;"><b>1　表面から400メートル</b></div>
+<div style="margin:0 0 16px;text-align:justify;">中継の中で紹介されたのは、はやぶさ2が今年の夏に行った、小惑星「トリフネ」のフライバイ（そばを通り過ぎながら観測すること）でした。リュウグウの砂を地球に届けたあと、はやぶさ2は延長の任務に入り、その最初の目標がトリフネでした。</div>
+<div style="border:1px solid #b8960c;background:#fffdf5;padding:16px 18px;margin:20px 0 26px;">
+<div style="font-size:14px;color:#b8960c;letter-spacing:0.1em;margin-bottom:8px;"><b>事実の確認②　400メートルは本当か</b></div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">本当です。フライバイは2026年7月5日の18時30分（日本時間）。JAXAの解析で、トリフネの表面からの最小距離は約400メートル、中心からは約744メートルと分かりました。太陽系の天体へのフライバイとしては、世界で最も近い記録です（インプレス・ウォッチ）。それまでの記録は、2012年に中国の探査機が作ったものでした（サイエンスポータル）。</div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">速さは秒速およそ5キロ（JAXA記者説明会資料）。トリフネは長さ約840メートル、幅約340メートルの、くびれのある雪だるまのような形の小惑星です（サイエンスポータル）。</div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">2024年の時点の計画では、最接近の距離は5〜20キロ、狙いの誤差は1キロ以内とされていました（国際宇宙会議の論文）。その後、目標は1キロ以下まで引き下げられ（インプレス・ウォッチ）、実際にはそれよりさらに近くを通りました。最後の軌道の調整は、探査機が自らの判断で行っています（サイエンスポータル）。</div>
+</div>
+<div style="color:#1a3a5c;font-size:18px;margin:28px 0 10px;padding-left:10px;border-left:5px solid #b8960c;line-height:1.6;"><b>2　すれ違いざまのレーザー</b></div>
+<div style="margin:0 0 16px;text-align:justify;">もう一つの見どころが、レーザーによる距離の測定でした。秒速5キロで飛びながら、直径1キロに満たない小惑星にレーザーを当てる。言葉にすると簡単ですが、これは針の穴を通すような作業です。</div>
+<div style="border:1px solid #b8960c;background:#fffdf5;padding:16px 18px;margin:20px 0 26px;">
+<div style="font-size:14px;color:#b8960c;letter-spacing:0.1em;margin-bottom:8px;"><b>事実の確認③　レーザー測距</b></div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">はやぶさ2のレーザー高度計（LIDAR）は、最接近の4分前から1分後まで、1秒に1回レーザーを放ちました（JAXA記者説明会資料）。トリフネに当たって戻ってきたのは2回で、最接近の約4秒前と約3秒前、距離はそれぞれ約20キロと約15キロでした（サイエンスポータル）。小惑星のフライバイでレーザーによる測距に成功したのは、世界で初めてです。</div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">つまり、400メートルまで近づいた瞬間に測ったのではなく、その数秒前、まだ20キロ近く離れたところで測っています。私自身、中継を見たときには一続きの出来事のように受け取っていたので、ここは改めて分けて書いておきます。</div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">このレーザー高度計は、もともとリュウグウに毎秒数十センチ以下でそっと降りるために作られたもので、秒速5キロを超える速さで使うことは想定していなかったそうです（マイナビニュース）。JAXAなどはこの成果を、馬を御しながら姿勢を整え、一瞬を逃さずに矢を放つ流鏑馬にたとえています（同）。</div>
+</div>
+<div style="color:#1a3a5c;font-size:18px;margin:28px 0 10px;padding-left:10px;border-left:5px solid #b8960c;line-height:1.6;"><b>3　なぜ地球防衛なのか</b></div>
+<div style="margin:0 0 16px;text-align:justify;">解説者は、ここから地球防衛の話をしていました。将来、地球にぶつかるかもしれない小惑星が見つかったとき、そこへ探査機を当てるための基礎となる技術が身についた、という趣旨でした。</div>
+<div style="border:1px solid #b8960c;background:#fffdf5;padding:16px 18px;margin:20px 0 26px;">
+<div style="font-size:14px;color:#b8960c;letter-spacing:0.1em;margin-bottom:8px;"><b>事実の確認④　地球防衛とのつながり</b></div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">JAXAはこのフライバイの狙いを、高い精度で探査機を導く技術を確かめ、小惑星の軌道を意図して変えることに応用できる技術を積み重ねることだと説明していました（インプレス・ウォッチ）。米国の惑星協会も、探査機を小惑星にぶつけて軌道をそらす方法に必要な軌道操作を、試す機会だったと位置づけています（惑星協会）。</div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">その「ぶつける方法」は、すでに一度試されています。米国のDART探査機は2022年9月26日、小惑星ディモルフォスに秒速約6.6キロで体当たりし、その公転の周期を11時間55分から32分縮めました。人類が天体の動きを意図して変えた、初めての例です（ニューズウィーク日本版）。そして欧州のHera探査機が今年11月にこの小惑星に着き、衝突の跡を調べ始めています（ドイツ航空宇宙センター）。Heraには、はやぶさ2の経験を受け継いだJAXAの熱赤外カメラが載っています（JAXA）。</div>
+<div style="font-size:14px;line-height:1.9;margin-bottom:9px;">なお、はやぶさ2がトリフネに「ぶつけた」わけではありません。確かめられたのは、高速で動く小さな天体に、狙いどおりに近づく力です。ぶつけるにも、そらすにも、まずそこへ正確にたどり着けなければなりません。解説者の言う「基礎的な技術」とは、この部分のことだと私は受け取りました。解説者の言葉そのものは、中継にまだ字幕が付いていないため、本稿では確かめられていません。</div>
+</div>
+<div style="background:#1a3a5c;color:#f5f1e8;font-size:17px;letter-spacing:0.1em;padding:10px 14px;margin:34px 0 20px;"><b>第三部　この技術は、皆で持つべきもの</b></div>
+<div style="margin:0 0 16px;text-align:justify;">この技術は、おそらく他の国々も注目しているところだと思います。実際、トリフネのフライバイの研究には米国の大学の研究者も名を連ねており（欧州惑星科学会議の要旨）、ドイツ航空宇宙センターも成果を詳しく伝えています（ドイツ航空宇宙センター）。地球防衛は、もはや一国の研究ではありません。米国が当て、欧州が調べ、日本が機器と経験を出す。そういう分担が、すでに始まっています。</div>
+<div style="margin:0 0 16px;text-align:justify;">同時に、目をそらしてはならない点もあります。高速で動く小さな的に、遠くから正確に探査機を導く技術は、裏返せば、別の目的にも使えてしまう技術です。だからこそ私は、この技術を平和のために皆で共有することが、最もふさわしい使い方だと考えます。</div>
+<div style="margin:0 0 16px;text-align:justify;">小惑星は国境を選びません。いつか地球にぶつかる天体が見つかったとき、それを最初に見つけるのがどの国の望遠鏡なのか、そらすための探査機をいちばん早く送れるのがどの国なのか、前もっては分かりません。だから、技術と知見を囲い込むのではなく、互いに差し出し合っておくことが、いちばん確かな備えになるはずです。日本が「はやぶさ」で培ってきた、小さな天体に近づいて確かめる技術は、その中で日本が担える大切な役割だと思います。</div>
+<div style="background:#1a3a5c;color:#f5f1e8;font-size:17px;letter-spacing:0.1em;padding:10px 14px;margin:34px 0 20px;"><b>結びに</b></div>
+<div style="margin:0 0 16px;text-align:justify;">「みお」は今朝、8年の旅を経て、水星でひとり立ちしました。はやぶさ2は2027年と2028年に地球のそばを通って弾みをつけ、2031年に最後の目的地、直径およそ11メートルの小惑星1998 KY26にたどり着く予定です（JAXA宇宙科学研究所）。</div>
+<div style="margin:0 0 16px;text-align:justify;">遠い天体へ出かけていく探査機は、宇宙の謎を解くだけでなく、私たちの暮らす星を守る力も、少しずつ持ち帰ってきてくれています。</div>
+<div style="margin:0 0 16px;text-align:justify;">日本は木曜日の昼前です。水星の上空では、ひとり立ちしたばかりの「みお」が、アンテナを伸ばす日を待っています。</div>
+<div style="margin-top:30px;padding:12px 14px;background:#efe9db;border:1px solid #c9bfa6;font-size:13px;line-height:1.8;color:#3e2a1b;">※　この記録は、JAXAのライブ中継を筆者が視聴し、印象に残った場面をもとに、公式の発表と報道で事実を確かめて記したものです。中継には現時点で字幕がなく、解説者の発言は筆者の記憶による要約です。英文の資料は筆者が訳しています。第三部の見方は筆者個人のものです。文責は三原嘉明にあります。</div>
+<div style="margin-top:22px;font-size:14px;color:#1a3a5c;"><b>◆ 出典</b></div>
+<div style="font-size:13px;line-height:1.9;color:#3e3426;margin:8px 0 20px;">・<a href="https://www.youtube.com/live/G1wnFE07OrM" target="_blank" rel="noopener" style="color:#1a3a5c;">JAXA：BepiColombo「みお」分離運用ライブ中継（2026年12月10日）</a><br>
+・<a href="https://www.isas.jaxa.jp/topics/004695.html" target="_blank" rel="noopener" style="color:#1a3a5c;">JAXA宇宙科学研究所：国際水星探査計画BepiColombo、水星到着</a><br>
+・<a href="https://www.astroarts.co.jp/article/hl/a/14788_bepicolombo" target="_blank" rel="noopener" style="color:#1a3a5c;">アストロアーツ：日欧の探査機「ベピコロンボ」、水星に到着</a><br>
+・<a href="https://www.watch.impress.co.jp/docs/topic/2162844.html" target="_blank" rel="noopener" style="color:#1a3a5c;">インプレス・ウォッチ：分離の予定時刻と「みお」の軌道</a><br>
+・<a href="https://news.yahoo.co.jp/articles/44384fca59d174adc9b0c5267f23588b97940309" target="_blank" rel="noopener" style="color:#1a3a5c;">共同通信（ヤフーニュース）：みおの分離を確認</a><br>
+・<a href="https://news.web.nhk/newsweb/na/nd-20261210de89362" target="_blank" rel="noopener" style="color:#1a3a5c;">NHK：「みお」ヨーロッパの探査機から分離</a><br>
+・<a href="https://news.yahoo.co.jp/articles/a8e9e9031b9682f5908b29f2fc27aac9da877cbd" target="_blank" rel="noopener" style="color:#1a3a5c;">産経新聞（ヤフーニュース）：「みお」観測軌道に投入</a><br>
+・<a href="https://www.jiji.com/jc/article?k=2026121000444&amp;g=soc&amp;m=rss" target="_blank" rel="noopener" style="color:#1a3a5c;">時事通信：来春にも科学観測開始</a><br>
+・<a href="https://www.watch.impress.co.jp/docs/news/2129332.html" target="_blank" rel="noopener" style="color:#1a3a5c;">インプレス・ウォッチ：トリフネへの最接近距離は400mと判明</a><br>
+・<a href="https://scienceportal.jst.go.jp/newsflash/20260814_n01/" target="_blank" rel="noopener" style="color:#1a3a5c;">サイエンスポータル：史上最接近フライバイ達成</a><br>
+・<a href="https://www.hayabusa2.jaxa.jp/enjoy/material/press/Hayabusa2_Press_20260730.pdf" target="_blank" rel="noopener" style="color:#1a3a5c;">JAXA：「はやぶさ２」記者説明会資料（2026年7月30日）</a><br>
+・<a href="https://iafastro.directory/iac/paper/id/86682/abstract-pdf/IAC-24,A3,4A,1,x86682.brief.pdf" target="_blank" rel="noopener" style="color:#1a3a5c;">国際宇宙会議（2024年）の論文要旨：はやぶさ2拡張ミッションのフライバイ計画</a><br>
+・<a href="https://www.watch.impress.co.jp/docs/news/2115547.html" target="_blank" rel="noopener" style="color:#1a3a5c;">インプレス・ウォッチ：1km以下まで近づき秒速5kmで通過（予告）</a><br>
+・<a href="https://news.mynavi.jp/techplus/article/20260817-4820752/" target="_blank" rel="noopener" style="color:#1a3a5c;">マイナビニュース：レーザー測距と流鏑馬のたとえ</a><br>
+・<a href="https://www.planetary.org/articles/hayabusa2s-flyby-of-asteroid-torifune" target="_blank" rel="noopener" style="color:#1a3a5c;">惑星協会：はやぶさ2のトリフネ・フライバイ</a><br>
+・<a href="https://www.newsweekjapan.jp/articles/-/49386" target="_blank" rel="noopener" style="color:#1a3a5c;">ニューズウィーク日本版：DARTが小惑星の軌道を変えることに成功</a><br>
+・<a href="https://www.dlr.de/en/latest/news/2026/asteroid-defence-hera-spacecraft-reaches-its-destination" target="_blank" rel="noopener" style="color:#1a3a5c;">ドイツ航空宇宙センター：Hera探査機、目的地に到着</a><br>
+・<a href="https://global.jaxa.jp/projects/sas/hera/" target="_blank" rel="noopener" style="color:#1a3a5c;">JAXA：Hera（JAXAの参加）</a><br>
+・<a href="https://meetingorganizer.copernicus.org/EPSC-DPS2025/EPSC-DPS2025-924.html" target="_blank" rel="noopener" style="color:#1a3a5c;">欧州惑星科学会議（2025年）の要旨：トリフネ・フライバイと地球防衛</a><br>
+・<a href="https://www.dlr.de/en/latest/news/2026/hayabusa2-asteroid-probe-spectacular-high-speed-flyby-of-the-mini-asteroid-torifune" target="_blank" rel="noopener" style="color:#1a3a5c;">ドイツ航空宇宙センター：トリフネの高速フライバイ</a><br>
+・<a href="https://www.isas.jaxa.jp/en/missions/spacecraft/current/hayabusa2.html" target="_blank" rel="noopener" style="color:#1a3a5c;">JAXA宇宙科学研究所：はやぶさ2拡張ミッション（英語）</a></div>
+<hr style="border:0;border-top:1px solid #c9bfa6;margin:30px 0 22px;">
+<div style="border:1px solid #1a3a5c;padding:16px 18px;margin:0 0 18px;">
+<div style="font-size:15px;color:#1a3a5c;margin-bottom:6px;"><b>姓名科学のページ</b></div>
+<div style="font-size:14px;line-height:1.9;">牧正人史先生が昭和三十三年に発見された姓名科学の体系を、デジタルの形で遺す仕事を続けています。お名前から、その方の持つ数理をご覧いただけます。<br><a href="https://yymm77.github.io/seimei-kagaku/" target="_blank" rel="noopener" style="color:#8b2e2e;">▶ 姓名科学の殿堂へ</a></div>
+</div>
+<div style="font-size:13px;color:#6b6252;line-height:1.9;margin-bottom:14px;">AIと人の創作の関係については、UCA（新しい知財の構想）として提言をまとめています。<a href="https://yymm77.github.io/seimei-kagaku/copyright-proposal.html" target="_blank" rel="noopener" style="color:#1a3a5c;">▶ 提言を読む</a></div>
+<div style="font-size:13px;color:#6b6252;line-height:1.9;margin-bottom:14px;">この記事の正本は、記録サイト「おてんとうさまの下で」にあります。<a href="https://yymm77.github.io/kiroku/2026/2026-12-10-hayabusa2-torifune.html" target="_blank" rel="noopener" style="color:#1a3a5c;">▶ 記録の正本を読む</a>　<a href="https://yymm77.github.io/kiroku/" target="_blank" rel="noopener" style="color:#1a3a5c;">▶ 記録の一覧へ</a></div>
+<div style="font-size:13px;color:#1a3a5c;letter-spacing:0.08em;margin:16px 0;">#はやぶさ2　#トリフネ　#みお　#ベピコロンボ　#水星　#地球防衛　#プラネタリーディフェンス　#JAXA　#平和利用</div>
+<div style="font-size:13px;color:#6b6252;margin-top:14px;">生かされて今を存在する</div>
+</div>
