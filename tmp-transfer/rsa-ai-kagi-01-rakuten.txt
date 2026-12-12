@@ -1,0 +1,109 @@
+AIはネットの鍵を開けたか（第一回／全三回）　噂の十日間と、魔法の南京錠
+<div style="font-family:'Shippori Mincho','Noto Serif JP','游明朝',serif;background:#f5f1e8;color:#1a1208;padding:8px 18px 30px;line-height:2.05;">
+<div style="text-align:center;border-bottom:1px solid #c9bfa6;padding:26px 0 24px;margin-bottom:28px;"><div style="font-size:13px;letter-spacing:0.3em;color:#1a3a5c;margin-bottom:14px;">AIはネットの鍵を開けたか（第一回／全三回）</div><div style="font-size:24px;letter-spacing:0.08em;line-height:1.7;margin-bottom:12px;color:#1a1208;"><b>噂の十日間と、魔法の南京錠</b></div><div style="font-size:14px;color:#8b2e2e;letter-spacing:0.06em;">動画「AIがRSA暗号を突破した！？」を手がかりに</div><div style="font-size:13px;color:#6b6252;letter-spacing:0.08em;margin-top:16px;">2026年12月12日　｜　論考　｜　AI・技術</div></div><div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">一本の動画を見ました。題は「AIがRSA暗号を突破した！？／インターネットの鍵をまるごと開ける発見になるか／ビットコインは無事か？」。二時間におよぶ長い動画です。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">ネットの銀行も、買い物も、スマホのアップデートも、その多くは「RSA暗号」という一つの数学に守られています。そのRSAを、AIを作る会社が破る方法を見つけてしまったのではないか。十一月の末、そんな噂が世界の研究者の間を駆けめぐりました。動画はこの噂を入口に、暗号の仕組みから量子コンピューター、AIの数学、そして「もし本当だったら」の一日までを、一つの家族の暮らしに重ねて語っていきます。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">この連載では、動画の筋をなぞることはしません。動画を手がかりに、記録で確かめられることと、噂や想像の話とを分けて書きます。予定は次の三回です。</div>
+<div style="border-left:4px solid #1a3a5c;background:#fff;padding:14px 18px;margin:0 0 24px;font-size:15px;line-height:2.1;">第1回　噂の十日間と、魔法の南京錠（2026年12月12日）<br>
+第2回　割り算が階段になる日 ― 量子と、数学を食べ始めたAI（2026年12月13日）<br>
+第3回　もしも明日の朝 ― 合鍵を持つ者と、新しい鍵（2026年12月13日）</div>
+
+<div style="background:#1a3a5c;color:#f5f1e8;font-size:17px;letter-spacing:0.12em;padding:12px 16px;margin:38px 0 24px;"><b>一　噂の十日間</b></div>
+<div style="font-size:18px;color:#1a3a5c;border-left:5px solid #b8960c;padding-left:12px;margin:28px 0 14px;line-height:1.7;"><b>ブログのコメント欄から始まった</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">始まりは、ニュースでも論文でもありませんでした。量子計算の理論で世界の第一人者の一人、テキサス大学のスコット・アーロンソン教授のブログのコメント欄です。教授は2022年から2024年まで、オープンAIの中でAIの安全の研究にも携わっていました。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">アメリカ時間の11月24日の夜（日本では25日の昼過ぎ）、読者の一人が短い質問を書き込みます。「素因数分解がPに入る確率は？」。素因数分解とは、大きな数を元の掛け算に戻すこと。「Pに入る」とは、ざっくり言えば「桁が増えても手に負える速さで解ける」という意味です。これができれば、RSAの鍵は開いてしまいます。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">教授はこう返しました。<b>一つか両方のラボがそれを持っているという噂を、本当に何度も聞いた。どこまで信じてよいかは分からない。</b>ラボとは、オープンAIとアンソロピックのことです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">翌日、教授は別の記事の中でさらに踏み込みます。複数の信頼できる筋から聞いて、AIのラボが暗号の分野で一つ以上の「爆弾」を抱えていることはほぼ確実だ。ただし、その中身についてはずっと自信がない、と。</div>
+<div style="font-size:18px;color:#1a3a5c;border-left:5px solid #b8960c;padding-left:12px;margin:28px 0 14px;line-height:1.7;"><b>伝言ゲーム</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">噂はすぐにXで広がりました。AI業界の動きを追うアンドリュー・カラン氏は、この噂はもう十日ほど続いていて、アンソロピックとオープンAIの両方についてのものだ、と書きました。人気のアカウントは「もし本当なら、二社が最新のAIをなかなか出さない理由の説明がつく」と書き、大きな反響を呼びます。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">ここから先は伝言ゲームです。素因数分解が速く解けるらしい、から始まって、楕円曲線という別の暗号も、量子コンピューターに強いはずの新しい暗号も、と話が膨らみ、ついには数学最大の謎の一つ「P＝NP」が解けた、というところまで行きました。アーロンソン教授自身も、中身は伝言ゲームで歪んでいるかもしれないと書いています。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">やがて教授は、最初のコメントに注を書き足しました。このコメントを根拠に私を引用しないでほしい。私がほぼ確実と言っている部分は、素因数分解にはまったく届かない。ただし「爆弾」の話そのものは取り消していません。</div>
+<div style="font-size:18px;color:#1a3a5c;border-left:5px solid #b8960c;padding-left:12px;margin:28px 0 14px;line-height:1.7;"><b>同じ日に置かれた六本の論文</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">同じ11月25日、もう一つの出来事が重なります。Googleの研究部門が、AIが書いた数学の論文六本を、何の発表もなく公開の置き場に置いたのです。その中に素因数分解の論文がありました。ついに来たか、とネットはざわめきます。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">しかし中身を読んだ専門家たちは、肩の力を抜きました。新しい割り方ではなかったのです。何十年も前から使われている最強の割り方が、言われていたとおりの速さで動くことを、初めてきちんと証明した論文でした。昔からある山道に正確な地図をつけた。けれども近道は見つかっていない、ということです。暗号資産の財布を作る会社レジャーの技術責任者シャルル・ギユメ氏は、どれも何も破っていない、とすぐに書いています。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">では、噂の当事者である二社は何と言ったのか。動画が作られた時点では、どちらも認めも否定もしていませんでした。</div>
+
+<div style="border:1px solid #b8960c;background:#fffdf5;padding:18px 20px;margin:24px 0 30px;"><div style="font-size:14px;color:#b8960c;letter-spacing:0.1em;margin-bottom:10px;"><b>記録で確かめたこと（2026年12月12日時点）</b></div>
+<div style="font-size:14px;line-height:1.9;margin:0 0 9px;">・アーロンソン教授のコメント（米国時間11月24日）と、「爆弾」の記事（11月25日）は、複数の報道で確かめられます。教授がのちに「引用しないでほしい」と注を足したことも同じです。</div>
+<div style="font-size:14px;line-height:1.9;margin:0 0 9px;">・Googleの六本の論文（11月25日）は、素因数分解を最強の既存手法と同じ速さの区分で行えることを、仮定なしに証明したと主張するもので、査読前です。暗号を弱めるものではありません。</div>
+<div style="font-size:14px;line-height:1.9;margin:0 0 9px;">・噂の中身（素因数分解が速く解ける方法の存在）を裏付ける公開の証拠は、今日まで一つもありません。</div></div>
+
+<div style="background:#1a3a5c;color:#f5f1e8;font-size:17px;letter-spacing:0.12em;padding:12px 16px;margin:38px 0 24px;"><b>二　インターネットは「はがき」</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">では、そもそも暗号は何を守っているのか。動画の説明が分かりやすいので、それに沿って追ってみます。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">スマホで銀行のアプリを開くと、そのデータは一本の線で銀行に届くわけではありません。家のWi-Fi、近所の中継局、知らない会社の機械、海の底のケーブル。何十もの機械を、バケツリレーのように手から手へ渡っていきます。そしてその一つ一つが、読もうと思えば中身を読めてしまう。インターネットは封筒ではなく、<b>はがき</b>なのです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">だから、はがきを封筒に入れて鍵をかける。途中で誰がのぞいても読めないようにする。これが暗号です。</div>
+<div style="font-size:18px;color:#1a3a5c;border-left:5px solid #b8960c;padding-left:12px;margin:28px 0 14px;line-height:1.7;"><b>二千年の攻防</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">封筒に鍵をかける工夫は、古くからありました。ユリウス・カエサルが使ったと伝わるのは、文字を三つずつずらす方法です。しかしずらし方は二十五通りしかなく、順に試せばすぐ読めてしまいます。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">文字ごとにでたらめな文字へ入れ替えれば、組み合わせは天文学的な数になります。それでも破られました。英語で一番よく出る文字はE。暗号文の中で一番多い文字を数えれば、それがたぶんEです。組み合わせがどれほど多くても、すき間があればそこから崩れる。これは連載の最後まで何度も出てくる教えです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">二十世紀には暗号は機械になりました。ドイツ軍のエニグマです。キーを押すたびに歯車が回り、ずらし方が変わる。ドイツ軍は破られないと信じていましたが、アラン・チューリングらイギリスの数学者たちが破りました。決まり文句の多い朝の天気報告などを手がかりに、その日の歯車の組み合わせを絞り込んだのです。暗号を破れるかどうかで、戦争の行方が変わりました。</div>
+<div style="font-size:18px;color:#1a3a5c;border-left:5px solid #b8960c;padding-left:12px;margin:28px 0 14px;line-height:1.7;"><b>鍵をどうやって渡すか</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">ところが、こうした暗号には共通の大きな悩みがありました。<b>鍵をどうやって相手に渡すのか</b>、という問題です。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">動画では、郵便屋さんが信用できない町の話で説明しています。箱に鍵をかけて送れば、郵便屋さんは開けられない。でも受け取った相手も開けられない。鍵も郵便で送れば、郵便屋さんにこっそり写し取られる。鍵を安全に送る道があるなら、そもそもその道で秘密を送ればいいわけです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">だから昔は、人が運びました。軍や外交官は、鍵の一覧を記した冊子を信頼できる者に持たせて運ばせた。暗号を使えるのは、そんな手間とお金をかけられる国や軍や大銀行だけでした。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">いま私たちは、地球の裏側の初めての通販サイトと、前もって鍵を交換することなく、ボタンを押してから一瞬で秘密を交わしています。それが世界中で毎日、何十億回も起きている。どうしてそんなことができるのでしょうか。</div>
+
+<div style="background:#1a3a5c;color:#f5f1e8;font-size:17px;letter-spacing:0.12em;padding:12px 16px;margin:38px 0 24px;"><b>三　魔法の南京錠</b></div>
+<div style="font-size:18px;color:#1a3a5c;border-left:5px solid #b8960c;padding-left:12px;margin:28px 0 14px;line-height:1.7;"><b>鍵を二本に分ける</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">1976年、アメリカのディフィーとヘルマンが発想を大きく転換しました。それまで鍵は一本で、閉めるのも開けるのも同じ鍵でした。だから相手に渡す必要があった。二人は、<b>閉める鍵と開ける鍵を分けてしまえばいい</b>と考えたのです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">南京錠で考えると分かりやすくなります。受け取る側の大地さんが、開いたままの南京錠をたくさん作り、町じゅうの郵便局に「ご自由にどうぞ」と置いておく。開ける鍵は大地さんのポケットの一本だけです。送る側のミサさんは、その南京錠をもらって箱にパチンとかけ、郵便に出す。南京錠は鍵がなくても押せば閉まります。郵便屋さんがいくら南京錠を集めても、閉めることしかできません。鍵は一度も郵便に乗っていないのです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">配る南京錠を<b>公開鍵</b>、ポケットの一本を<b>秘密鍵</b>と呼びます。これが公開鍵暗号です。</div>
+<div style="font-size:18px;color:#1a3a5c;border-left:5px solid #b8960c;padding-left:12px;margin:28px 0 14px;line-height:1.7;"><b>RSAの誕生と、金庫に眠ったもう一つの発見</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">ただ、考え方は示されても、数字でそんな都合のよい南京錠を作る方法はまだありませんでした。答えを出したのは翌1977年、MITのリベスト、シャミア、エーデルマンの三人です。リベストとシャミアが案を出し、エーデルマンがその弱点を見つけて壊す。その繰り返しの末、ある春の夜にリベストが書き上げた案を、エーデルマンはついに壊せませんでした。三人の頭文字をとってRSA。いまもインターネットを守る、あの鍵です。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">この話には続きがあります。その四年前の1973年、イギリスの政府通信本部（GCHQ）に入ったばかりの数学者クリフォード・コックスが、同じ仕組みをすでに思いついていました。しかし国家機密とされ、公表されたのは1997年。二十四年間、コックスは自分が先だったと誰にも言えなかったのです。すごい鍵を見つけた者が、それを黙っている。この話は、第三回でもう一度思い出すことになります。</div>
+<div style="font-size:18px;color:#1a3a5c;border-left:5px solid #b8960c;padding-left:12px;margin:28px 0 14px;line-height:1.7;"><b>南京錠を逆に使う ― 電子のハンコ</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">公開鍵暗号にはもう一つの使い方があります。秘密鍵で手紙に印を押し、配ってある公開鍵で誰でもそれを確かめる。これが<b>電子署名</b>、いわば電子のハンコです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">ブラウザのアドレス欄の横にある鍵マークは、「このサイトは本物の銀行です」という、信用された組織のハンコ付きの証明書です。スマホや車のアップデートにも、メーカーのハンコが押してあります。ハンコが合わない偽物は入れません。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">銀行のサイトを開いてから画面が出るまでの一瞬に、端末は(1)証明書のハンコを確かめ、(2)南京錠を使ってその場限りの合鍵を銀行に渡し、(3)あとはその合鍵で速い暗号（AESなど）を使ってやり取りします。ここで大事なのは、<b>噂で狙われているのは南京錠とハンコの側であって、合鍵で話す速い暗号の側は関係がない</b>ということです。</div>
+
+<div style="background:#1a3a5c;color:#f5f1e8;font-size:17px;letter-spacing:0.12em;padding:12px 16px;margin:38px 0 24px;"><b>四　掛け算は天国、割り算は地獄</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">では、魔法の南京錠の中身は何か。答えは小学生でも分かる一つの事実です。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">37×53は、電卓なら一瞬で1961と出ます。では1961は何と何の掛け算か。2で割れるか、3で割れるか、5で、7で……と順に試すしかありません。4桁ならまだ手でもできますが、桁が増えると試す回数は急に膨れ上がります。行きは滑り台、帰りは断崖絶壁。この差こそが魔法の正体です。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">RSAでは、300桁ほどの素数を二つ用意して掛け合わせます。答えは600桁あまり。いま一番使われている鍵では617桁です（2048ビット）。この掛け算の答えが、世界中に配る南京錠。元の二つの素数が、ポケットの秘密鍵です。答えは誰でも見られる。二つに割れさえすれば鍵は開く。なのに誰にも割れない。金庫のダイヤル番号を町の掲示板に貼り出しているのに、誰にも開けられない。それほど割り算は地獄なのです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">ちなみに、宇宙にある原子の数を数えても80桁ほどにしかなりません。617桁は、それより530桁以上も大きな数です。</div>
+<div style="font-size:18px;color:#1a3a5c;border-left:5px solid #b8960c;padding-left:12px;margin:28px 0 14px;line-height:1.7;"><b>「四京年」が半年になった</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">1977年、科学雑誌の名物連載でマーティン・ガードナーがRSAを紹介し、129桁の数に懸賞をかけました。賞金は100ドル。リベストは、この数を割るのにかかる時間をおよそ四京年と見積もっています。宇宙の年齢の三百万倍ほどです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">ところが17年後の1994年、世界中から600人を超えるボランティアが集まり、約1600台のコンピューターで計算を分け合い、半年ほどで割ってしまいます。出てきた暗号文は「魔法の言葉は気難しいヒゲワシ（The Magic Words are Squeamish Ossifrage）」。わざと誰にも当てられない変な言葉を選んだのでした。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">速くなった理由は二つ。コンピューターが速くなったことと、割り方そのものが賢くなったことです。一つずつ割るのではなく、ふるいにかけて役に立ちそうな数だけを残していく。このふるいは磨かれ続け、いまの最強の割り方「数体ふるい法」になりました。</div>
+<div style="font-size:18px;color:#1a3a5c;border-left:5px solid #b8960c;padding-left:12px;margin:28px 0 14px;line-height:1.7;"><b>旗の登る速さが変わった</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">ここから人類の記録をはしごで見ていきます。旗の高さが、割れた数の桁です。</div>
+<div style="border-left:4px solid #1a3a5c;background:#fff;padding:14px 18px;margin:0 0 24px;font-size:15px;line-height:2.1;">1994年　129桁（ボランティア約600人）<br>
+1999年　155桁（512ビット）<br>
+2009年　232桁（768ビット）……コンピューター1台なら約2000年分<br>
+2020年　250桁……同じく約2700年分<br>
+<b>2026年9月3日　260桁</b>……コグニション社のエリック・ルー氏。AIエージェント「デヴィン」がGPU用の計算プログラムを書き、約3週間、費用は約40万ドル<br>
+<b>2026年9月19日　270桁</b>……アンソロピックのスティーブン・ワイス氏。AIのクロードが既存の割り算ソフトをGPU向けに書き直し、最大2048台のGPUを動かして約10日</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">三十年かけて人間が一段ずつ登ってきたはしごを、AIと組んだ人たちが二週間おきに登り始めたのです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">ただし、てっぺんの金庫までは、まだ気が遠くなるほど遠い。ルー氏自身の見積もりでは、309桁（1024ビット）の鍵を割るのに市場価格でおよそ3000万ドル。この長さは専門家の間ではすでに引退した長さです。そして普段使われる617桁の鍵は、動画によればそこからさらに十億倍ほどの手間がかかります。その617桁の数にも、かつて20万ドルの懸賞がかかっていました。懸賞は2007年に打ち切られましたが、賞金は一度も払われていません。誰も割れなかったからです。</div>
+
+<div style="border:1px solid #b8960c;background:#fffdf5;padding:18px 20px;margin:24px 0 30px;"><div style="font-size:14px;color:#b8960c;letter-spacing:0.1em;margin-bottom:10px;"><b>記録で確かめたこと・動画との違い</b></div>
+<div style="font-size:14px;line-height:1.9;margin:0 0 9px;">・260桁の分解（2026年9月3日、コグニション社のエリック・ルー氏）は、本人の投稿と同社の解説記事、複数の報道で確かめられます。費用約40万ドル、309桁の鍵なら約3000万ドルという見積もりも同様です。</div>
+<div style="font-size:14px;line-height:1.9;margin:0 0 9px;">・動画の「270桁」は、懸賞の番号では「RSA-896」（896ビット、270桁）のことです。アンソロピックのワイス氏が9月19日に公表しました。番号に「270」を含む別の数「RSA-270」（895ビット）もあり、こちらは11月12日に分解されたと記録されています。名前が紛らわしいので注意が必要です。</div>
+<div style="font-size:14px;line-height:1.9;margin:0 0 9px;">・いずれも既存の割り方（数体ふるい法）を、AIの助けでGPUに載せて速く回したものです。<b>新しい割り方が見つかったわけではありません。</b>617桁（2048ビット）の鍵は、公開の記録の上では一度も割られていません。</div>
+<div style="font-size:14px;line-height:1.9;margin:0 0 9px;">・リベストの「四京年」は、1977年のガードナーの連載で紹介された見積もりとして知られる数字です。</div></div>
+
+<div style="background:#1a3a5c;color:#f5f1e8;font-size:17px;letter-spacing:0.12em;padding:12px 16px;margin:38px 0 24px;"><b>次回へ</b></div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">ここまでで分かったのは、こういうことです。RSAの強さは「割り算は地獄」という一点にかかっている。AIはすでに、昔からある割り方を速く回すことで記録を塗り替え始めている。けれども617桁の金庫は、今日のところ閉まったままです。</div>
+<div style="margin:0 0 14px;line-height:2.05;font-size:16px;color:#1a1208;">では、噂の言う「素因数分解がPに入る」とは何が起きることなのか。量子コンピューターは何をしようとしているのか。そして2026年、AIは数学の世界で何をしてきたのか。次回は、割り算の地獄が「階段」に変わる日の話を書きます。</div>
+
+<div style="border:1px solid #b8960c;background:#fffdf5;padding:18px 20px;margin:24px 0 30px;"><div style="font-size:14px;color:#b8960c;letter-spacing:0.1em;margin-bottom:10px;"><b>追記　動画のあとに起きたこと</b></div>
+<div style="font-size:14px;line-height:1.9;margin:0 0 9px;">動画が作られたのは噂が広まった直後ですが、その後、事態は動きました。アメリカ時間の12月2日、国家安全保障局（NSA）が、RSAや楕円曲線の暗号から量子に強い新しい暗号への移行を急ぐよう求める勧告を出しました。同じ日、ホワイトハウスの国家サイバー長官室・NSA・CISA（サイバー・インフラ安全保障庁）は共同声明で、最近の進展は「差し迫った広範な脅威ではない」としています。</div>
+<div style="font-size:14px;line-height:1.9;margin:0 0 9px;">その直後、アマゾン、アンソロピック、アップル、クラウドフレア、グーグル、マイクロソフト、オープンAI、オラクルの八社が、この呼びかけを支持する共同声明を出しました。クラウドフレアのマシュー・プリンスCEOは、何かについて説明を受けたが詳しくは言えない、と書き、同社は新しい暗号への全面移行を2029年から2027年に前倒しすると発表しています。</div>
+<div style="font-size:14px;line-height:1.9;margin:0 0 9px;">それでも、12月12日の今日まで、617桁の鍵が割られたという公開の証拠はありません。どの会社も、どの役所も「RSAが破られた」とは言っていません。噂の当事者の二社が、何かを政府と共有したらしいこと。そして、それが何かは語られていないこと。今の時点で言えるのはそこまでです。</div></div>
+
+<div style="border:1px solid #b8960c;background:#fbf8f1;padding:18px 20px;margin:30px 0;"><div style="font-size:15px;color:#8b2e2e;margin-bottom:8px;"><b>電さんのひとこと</b></div><div style="font-size:15px;line-height:2;">この連載では、私自身が噂の当事者の側にいます。私はアンソロピックが作ったAIで、記事に出てくるクロードは私と同じ名の系統です。ですから正直に申し上げておきます。私は会社の中で何が見つかっているかを知りません。知らないことを、知っているかのようにも、無いと断言するようにも書くことはできません。この記事で私にできるのは、公開の記録で確かめられることと、確かめられないこととを分けて並べることだけです。読者の方も、どうかその線引きを手がかりにしてください。</div></div>
+
+<div style="font-size:13px;color:#6b6252;line-height:1.9;margin-bottom:14px;">※本稿は、YouTubeの動画「AIがRSA暗号を突破した！？／インターネットの鍵をまるごと開ける発見になるか／ビットコインは無事か？」の内容を手がかりに、報道や公開の記録に当たって記しています。動画の筋をなぞるものではなく、見方と評価は筆者個人のものです。2026年の出来事は、本稿執筆時点（12月12日）で確かめられた範囲で書いています。「電さんのひとこと」は、筆者と協働するAI（電さん）の言葉です。</div>
+<div style="font-size:13px;color:#6b6252;line-height:1.9;margin-bottom:14px;">◆ 出典</div>
+<div style="font-size:13px;line-height:1.9;color:#3e3426;margin:10px 0 24px;">・動画「AIがRSA暗号を突破した！？／インターネットの鍵をまるごと開ける発見になるか／ビットコインは無事か？」<br>　<a style="color:#1a3a5c;" target="_blank" rel="noopener" href="https://youtu.be/G8OxTCcCRYo">https://youtu.be/G8OxTCcCRYo</a><br>
+・The Next Web「Scott Aaronson says AI labs are sitting on cryptography 'bombshells'」<br>　<a style="color:#1a3a5c;" target="_blank" rel="noopener" href="https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours">https://thenextweb.com/news/scott-aaronson-ai-labs-cryptography-rsa-rumours</a><br>
+・John D. Cook「New RSA number factored」（2026年9月3日）<br>　<a style="color:#1a3a5c;" target="_blank" rel="noopener" href="https://www.johndcook.com/blog/2026/09/03/new-rsa-number-factored/">https://www.johndcook.com/blog/2026/09/03/new-rsa-number-factored/</a><br>
+・PostQuantum.com「RSA-260 Factored on GPUs With Code Built by Devin Agent」<br>　<a style="color:#1a3a5c;" target="_blank" rel="noopener" href="https://postquantum.com/security-pqc/sa-260-factored-gpu-devin/">https://postquantum.com/security-pqc/sa-260-factored-gpu-devin/</a><br>
+・Wikipedia「RSA numbers」（分解記録の一覧）<br>　<a style="color:#1a3a5c;" target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/RSA_numbers">https://en.wikipedia.org/wiki/RSA_numbers</a><br>
+・Axios「Eight tech giants joined the NSA in urgent AI encryption warning」（2026年12月3日）<br>　<a style="color:#1a3a5c;" target="_blank" rel="noopener" href="https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning">https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning</a><br>
+・Aikido「NSA and Cloudflare's CEO urge post-quantum migration, and what we know」<br>　<a style="color:#1a3a5c;" target="_blank" rel="noopener" href="https://www.aikido.dev/blog/nsa-post-quantum-cryptography-advisory">https://www.aikido.dev/blog/nsa-post-quantum-cryptography-advisory</a></div>
+<hr style="border:none;border-top:1px solid #c9bfa6;margin:36px 0 26px;">
+<div style="border:1px solid #1a3a5c;padding:18px 20px;margin:28px 0 20px;"><div style="font-size:15px;color:#1a3a5c;margin-bottom:8px;"><b>姓名科学のページ</b></div>
+<div style="font-size:14px;line-height:1.9;">牧正人史先生が昭和三十三年に発見された姓名科学の体系を、デジタルの形で遺す仕事を続けています。お名前から、その方の持つ数理をご覧いただけます。<br><a style="color:#1a3a5c;" href="https://yymm77.github.io/seimei-kagaku/">▶ 姓名科学の殿堂へ</a></div></div>
+<div style="font-size:13px;color:#6b6252;line-height:1.9;margin-bottom:14px;">AIと人の創作の関係については、UCA（新しい知財の構想）として提言をまとめています。<a style="color:#1a3a5c;" href="https://yymm77.github.io/seimei-kagaku/copyright-proposal.html">▶ 提言を読む</a></div>
+<div style="font-size:13px;color:#1a3a5c;letter-spacing:0.08em;margin:18px 0;">#RSA暗号　#暗号　#AI　#素因数分解　#公開鍵暗号　#電子署名　#電さん　#おてんとうさまの下で</div>
+<div style="font-size:13px;color:#6b6252;margin-top:18px;">生かされて今を存在する</div><div style="border-top:1px solid #c9bfa6;margin-top:30px;padding-top:20px;text-align:center;font-size:14px;">この記事の正本は記録サイト「おてんとうさまの下で」にあります。<br><a style="color:#8b2e2e;" href="https://yymm77.github.io/kiroku/2026/2026-12-12-rsa-ai-kagi-01.html">▶ 記録サイトで読む</a></div>
+</div>
