@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>わたし達の防衛講座 総目録</title>
+<meta name="claude:search" content="機関誌『わたし達の防衛講座』平成10年版から令和9年版まで30冊の総目録と横断検索。筆者名・題名の言葉・種別（巻頭言、講演、会員の発言、詩歌など）・巻の範囲で記事と短歌・俳句を絞り込める。白地に赤の題字を思わせる、図書館の索引カードのような一覧。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;800&family=Noto+Sans+JP:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf7,#16110f);--ink:light-dark(#1d1a17,#f2ece4);--mut:light-dark(#6b625a,#b3a89c);--red:light-dark(#b3121b,#ff6b6b);--gold:light-dark(#f4e6b0,#3a3018);--line:light-dark(#e6ddd0,#3a322b);--card:light-dark(#ffffff,#211a16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Serif JP",serif;line-height:1.15;margin:0}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V0EMF3WHLM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-V0EMF3WHLM');</script>
+</head>
+<body>
+<style>
+header{background:var(--red);color:#fff;padding:28px 0 22px}
+header h1{font-size:clamp(30px,6vw,50px);font-weight:800;letter-spacing:.02em}
+header p{margin:8px 0 0;font-size:16px;opacity:.95}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:15px}
+.stats b{font-family:"Noto Serif JP",serif;font-size:26px;margin-right:4px}
+</style>
+<header><div class="wrap">
+<h1>わたし達の防衛講座 総目録</h1>
+<p>平成10年版（創刊号）から令和9年版（創刊30年記念・制作中）まで、全30冊の目次と文芸欄を一つにまとめた索引です。</p>
+<div class="stats"><span><b>30</b>冊</span><span><b id="nA">—</b>記事</span><span><b id="nP">—</b>首（短歌・俳句・川柳）</span><span><b id="nW">—</b>名の筆者</span></div>
+</div></header>
+
+<style>
+.search{background:var(--gold);border-bottom:1px solid var(--line);padding:16px 0;position:sticky;top:0;z-index:5}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#q{flex:1 1 280px;font-size:18px;padding:12px 14px;border:2px solid var(--red);border-radius:10px;background:var(--card);min-height:48px}
+select{padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);min-height:44px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{border:1px solid var(--red);background:var(--card);color:var(--red);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:var(--red);color:#fff}
+.range{font-size:14px;color:var(--mut)}
+.btn{border:0;background:var(--ink);color:var(--bg);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer;font-size:15px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+@media(max-width:900px){.search{position:static}}
+</style>
+<section class="search" aria-label="検索"><div class="wrap">
+<div class="row">
+<input id="q" type="search" placeholder="筆者名・題名の言葉・歌の言葉で検索（例：永江太郎、尖閣、靖國、海ゆかば）" autocomplete="off">
+<select id="fld" aria-label="検索する項目"><option value="all">すべての項目</option><option value="au">筆者・作者</option><option value="ti">題名・副題</option><option value="sec">欄</option><option value="po">詩歌の本文</option></select>
+</div>
+<div class="row" style="margin-top:10px">
+<span class="range">巻</span>
+<select id="from" aria-label="この巻から"></select><span class="range">〜</span><select id="to" aria-label="この巻まで"></select>
+<select id="sort" aria-label="並べ方"><option value="v">巻・頁の順</option><option value="vd">新しい巻から</option><option value="au">筆者の五十音（読みでなく字順）</option></select>
+<button class="btn ghost" id="reset" type="button">条件を消す</button>
+<button class="btn" id="copy" type="button">結果をコピー（表計算用）</button>
+</div>
+<div class="chips" id="kinds" aria-label="種別で絞り込む"></div>
+</div></section>
+
+<style>
+nav.tabs{display:flex;gap:4px;border-bottom:2px solid var(--line);margin:18px 0 0;overflow-x:auto}
+nav.tabs button{background:none;border:0;padding:12px 16px;min-height:44px;cursor:pointer;font-size:16px;border-bottom:3px solid transparent;margin-bottom:-2px;flex:none}
+nav.tabs button[aria-selected=true]{border-color:var(--red);color:var(--red);font-weight:600}
+#count{margin:14px 0 6px;color:var(--mut);font-size:15px}
+.list{list-style:none;margin:0;padding:0}
+.it{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.vol{font-size:14px;color:var(--mut);line-height:1.4}
+.vol b{display:block;color:var(--ink);font-size:15px}
+.ti{font-size:17px;font-weight:600;line-height:1.45}
+.sub{font-weight:400;color:var(--mut);font-size:15px}
+.meta{font-size:14px;color:var(--mut);margin-top:2px}
+.au{color:var(--red);cursor:pointer;background:none;border:0;padding:0;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.tag{display:inline-block;font-size:12.5px;border:1px solid var(--line);border-radius:4px;padding:0 6px;margin-right:6px;color:var(--ink);background:var(--card)}
+.tag.poem{border-color:var(--red);color:var(--red)}
+.poemtxt{font-family:"Noto Serif JP",serif;font-size:17px;line-height:1.7}
+mark{background:light-dark(#ffe58a,#6b5a10);color:inherit;padding:0 1px}
+#more{margin:16px 0 40px}
+@media(max-width:600px){.it{grid-template-columns:1fr}.vol b{display:inline;margin-right:6px}}
+</style>
+<main class="wrap">
+<nav class="tabs" role="tablist">
+<button role="tab" id="t-res" aria-selected="true">検索結果</button>
+<button role="tab" id="t-au" aria-selected="false">筆者一覧</button>
+<button role="tab" id="t-vol" aria-selected="false">巻一覧</button>
+<button role="tab" id="t-note" aria-selected="false">凡例・注記</button>
+</nav>
+<section id="p-res"><p id="count">読み込み中…</p><ul class="list" id="list"></ul><button class="btn ghost" id="more" type="button" hidden>さらに表示</button></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin:16px 0 40px}
+.au-b{display:flex;justify-content:space-between;gap:8px;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:10px 12px;min-height:44px;cursor:pointer;font-size:15px}
+.au-b span{color:var(--mut);font-size:13px;flex:none}
+#auf{margin-top:16px;width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:16px;min-height:44px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:16px 0 40px}
+.vc{border:1px solid var(--line);border-left:6px solid var(--red);background:var(--card);border-radius:8px;padding:12px 14px;font-size:14px;color:var(--mut);line-height:1.5}
+.vb{display:block;width:100%;text-align:left;background:none;border:0;padding:0 0 6px;cursor:pointer;color:inherit;font-size:14px;line-height:1.5}
+a.pdf{color:var(--red);font-size:14px;white-space:nowrap;display:inline-block;padding:4px 0}
+.vc b{display:block;font-family:"Noto Serif JP",serif;color:var(--ink);font-size:19px}
+.vc i{font-style:normal;color:var(--red)}
+.note{max-width:70ch;margin:16px 0 48px}
+.note li{margin:6px 0}
+</style>
+<section id="p-au" hidden><input id="auf" type="search" placeholder="筆者名を絞り込む" autocomplete="off"><div class="grid" id="aulist"></div></section>
+<section id="p-vol" hidden><div class="vgrid" id="vlist"></div></section>
+<section id="p-note" hidden><div class="note">
+<h2 style="font-size:24px;margin-top:16px">凡例</h2>
+<ul>
+<li>各巻の「CONTENTS」（目次）から一記事ずつ書き取りました。頁は冊子に印刷された頁です。</li>
+<li>「会員の発言」などで、目次に欄の開始頁しか載っていない記事は「82〜」のように欄の開始頁を示しています。</li>
+<li>短歌・俳句・川柳は、平成27年版以降の巻頭の「文芸」欄（4頁）から一首ずつ書き取りました。それより前の巻の歌は、目次に載っている分だけを記事として収めています。</li>
+<li>検索では「髙・高」「﨑・崎」「齊・齋・斉」「眞・真」「邊・邉・辺」「澤・沢」「國・国」「廣・広」などの異体字を同じ字として扱います。</li>
+<li>巻の呼び名はファイル名に合わせています（平成10年版＝平成10年1月1日発行、年度でいえば平成9年度）。</li>
+</ul>
+<h2 style="font-size:24px;margin-top:24px">注記（原本と照らして確かめたいところ）</h2>
+<ul>
+<li><b>平成12年版</b>：スキャンに目次の頁がないため、本文の各記事の扉から拾いました。</li>
+<li><b>「PDFを開く」</b>：Googleドライブのその巻を開きます（三原さんのアカウントで開けます）。ドライブでは頁を指定して開けないため、表示した「PDFの◯ページ目」を頼りに進んでください。PDFの頁は、平成12年版・平成25年版・平成26年版では印刷頁と同じ、ほかの巻では印刷頁＋2です（12冊で本文と照らして確かめ、残りは目次・巻頭言の位置から割り出しています）。</li>
+<li><b>令和9年版（制作中）</b>：目次の柱が「令和8年わたし達の防衛講座」のままです。「機関誌創刊三〇年」の号で、令和8年度の活動を載せているので、「令和9年」の誤りではないかと思われます。</li>
+<li><b>松原茂弘／松原重弘</b>：平成10年版・平成26年版では「茂弘」、令和3年版の再掲載では「重弘」と印刷されています。</li>
+<li><b>岡崎布喜子／布貴子</b>：平成29年版だけ「布貴子」と読めます。</li>
+<li><b>川田眞佐子／真佐子</b>：令和6年版は「真佐子」と印刷されています（検索では同じ人として出ます）。</li>
+<li>平成10年版のPDFの途中に、「平成26年 謹賀新年」と入った広告の頁が1枚紛れ込んでいます。</li>
+</ul>
+</div></section>
+</main>
+
+<footer class="wrap" style="padding:20px 16px 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)"><a href="../" style="color:var(--red)">おてんとうさまの下で（入口）へ</a>　｜　<a href="../kiroku/" style="color:var(--red)">記録の一覧へ</a><br>作成：2026年12月18日（金）　一般社団法人東京郷友連盟 機関誌『わたし達の防衛講座』の目次をもとに作成。「PDFを開く」は作成者のGoogleドライブを開くため、共有されていない方には開けません。</footer>
+<script>
+{
+const KINDS=['巻頭言','講演','寄稿','会員の発言','報告','詩歌','祝辞','記念記事','追悼','書評','資料','再掲載','グラビア','表紙写真説明','会務','広告','編集後記'];
+const VOLS=['H10','H11','H12','H13','H14','H15','H16','H17','H18','H19','H20','H21','H22','H23','H24','H25','H26','H27','H28','H29','H30','H31','R02','R03','R04','R05','R06','R07','R08','R09'];
+const VINFO={H10:'本部直轄郷友会 新春特集号',H11:'本部直轄郷友会 新春特集号',H12:'東京都支部',H13:'(社)日本郷友連盟東京都支部 新春特集号',H14:'東京都支部 新春特集号',H15:'東京都支部 新春特集号',H16:'東京都支部 新春特集号',H17:'東京都郷友会 17年新春特集号',H18:'東京都郷友会 18年新春特集号',H19:'東京都郷友会 19年新春特集号',H20:'東京都郷友会',H21:'東京都郷友会',H22:'東京都郷友会',H23:'東京都郷友会',H24:'東京都郷友会',H25:'東京都郷友会',H26:'東京都郷友会 創立60周年記念特集号',H27:'東京都郷友会',H28:'東京都郷友会',H29:'(一社)東京郷友連盟 機関誌創刊20年記念特集号',H30:'(一社)東京郷友連盟',H31:'(一社)東京郷友連盟',R02:'(一社)東京郷友連盟',R03:'(一社)東京郷友連盟',R04:'(一社)東京郷友連盟',R05:'(一社)東京郷友連盟',R06:'(一社)東京郷友連盟',R07:'(一社)東京郷友連盟',R08:'(一社)東京郷友連盟',R09:'(一社)東京郷友連盟 機関誌創刊30年記念特集号（制作中）'};
+const FILE={H10:'1NwRzoCke9d2NqKpt49LHTj-rKIUzqiPP',H11:'1tS3BK4liy8_Y3Aij5_cB_NbMUWU6K3v1',H12:'1aNd0WLuOZ4M6JKQDi4l4VbYOwO7lJgc4',H13:'1E2GtAuZImGAhLiRL89uq_b3OMMUz2xnp',H14:'1-GhQ-Mf1WpR8-5WAybGYClzjf3BPTRbH',H15:'10oPtIw9XHZAjM5slTs50DKM9vJYM8qHj',H16:'17d13mDY900MUlm5jsrDYZb3_w7cHqdDT',H17:'1JxOJHtARvpJ301PB-EiKGg2jkxYu7M16',H18:'1ysb6jlWer7P8P4-kXR9SUVFuNiOFFTzH',H19:'1mzDZxSCqqRECWxYKPXngKd4gK2zUb1dG',H20:'1Br9vsBUt1xV7r2giSGlmtFOnYqNpC6P0',H21:'1XazXLbaw8PnPnRFCXeulnVsM6m4RZVlO',H22:'1ISjE20Mesji8C6EL8r--4DkJ_tCIJ8cW',H23:'1Ey_DQyckG4Zf9IYUE7YK6yMVcSSrxSu3',H24:'1Joo1tCqMqI0ISsn_igY7lILl6zKg8rzD',H25:'1T3xaudkFlEsUaVqFb1CwcjOTXU9HGnEv',H26:'1dEaH5tg7WvPZsJZSj65C0eCeD2gfv-Ha',H27:'1cRzQr0p5nHNHaIm_X9t0KG_iGUVlU2lR',H28:'1szJxVdnFTvfO7g2h5LHXBTF94TvhSYEO',H29:'1ZmcJAUP9dYOwGx7wmQ4ngDxtm1APTEFj',H30:'18Uy2R6YyRvQUttZeDzNoClmuTMWf2wem',H31:'1mQ7pbDSXZ9kL3Hdifwi_Hfa23P8w4lAn',R02:'1NVSXrqd9XQXpTjz0XG1ynb9eSw2t6swd',R03:'1x3hYgv5iklfFuWpjOJLhi0jkAPXPvilJ',R04:'1G-D5MzCXH2cqsqFcbJl55t5yi0-KPMCp',R05:'1I_l5wptj_SlbYf0cFgceKwwJm1aXE8kp',R06:'1H1KUKUD8mtVg-bpu9TZR3N8MhmrvH-mO',R07:'1NlKbIZg82Zd03DB-eJ6HGQDpZuuJDSVm',R08:'1nMDeF7RrPA_NYk6ZUh0yFWlP_8Hg1QMF',R09:'1Q_SjMBL1Rh3CrcvS5QIXqaRjpTQwXyGf'};
+const OFF=v=>(v==='H12'||v==='H25'||v==='H26')?0:2;
+const furl=v=>'https://drive.google.com/file/d/'+FILE[v]+'/view';
+const plink=(v,pg)=>{const m=/^(\d+)/.exec(pg);const n=m?(+m[1]+OFF(v)):null;return `<a class="pdf" href="${furl(v)}" target="_blank" rel="noopener">PDFを開く${n?`（PDFの${n}ページ目）`:''}</a>`};
+const vname=v=>(v[0]=='H'?'平成':'令和')+(+v.slice(1))+'年版';
+const vyear=v=>(v[0]=='H'?1988:2018)+(+v.slice(1));
+const VAR={'髙':'高','﨑':'崎','齊':'斉','齋':'斉','眞':'真','邊':'辺','邉':'辺','澤':'沢','國':'国','廣':'広','鷗':'鴎','嶋':'島','ヶ':'ケ','ヵ':'ケ','靖國':'靖国'};
+const norm=s=>(s||'').normalize('NFKC').replace(/[髙﨑齊齋眞邊邉澤國廣鷗嶋ヶヵ]/g,c=>VAR[c]).replace(/[\s　・]/g,'').toLowerCase();
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=i=>document.getElementById(i);
+let rows=[],shown=60,state={q:'',fld:'all',from:'H10',to:'R09',kinds:new Set(),sort:'v'};
+try{const s=JSON.parse(localStorage.getItem('wbidx')||'null');if(s){Object.assign(state,s);state.kinds=new Set(s.kinds||[])}}catch(e){}
+const save=()=>{try{localStorage.setItem('wbidx',JSON.stringify({...state,kinds:[...state.kinds]}))}catch(e){}};
+const opt=VOLS.map(v=>`<option value="${v}">${vname(v)}</option>`).join('');
+$('from').innerHTML=opt;$('to').innerHTML=opt;
+$('kinds').innerHTML=KINDS.map(k=>`<button type="button" class="chip" data-k="${k}" aria-pressed="false">${k==='詩歌'?'詩歌（短歌・俳句・川柳）':k}</button>`).join('');
+const pnum=p=>{const m=/(\d+)/.exec(p);return m?+m[1]:(p==='巻頭'?0:9999)};
+function hl(text,q){const t=esc(text);if(!q)return t;
+  // highlight raw occurrences of query (normalized match done separately)
+  const raw=q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');try{return t.replace(new RegExp(raw,'gi'),m=>`<mark>${m}</mark>`)}catch(e){return t}}
+function apply(){
+  const q=norm(state.q),fi=VOLS.indexOf(state.from),ti=VOLS.indexOf(state.to),lo=Math.min(fi,ti),hi=Math.max(fi,ti);
+  let r=rows.filter(x=>{const vi=VOLS.indexOf(x.v);if(vi<lo||vi>hi)return false;
+    if(state.kinds.size&&!state.kinds.has(x.k))return false;
+    if(!q)return true;const f=state.fld;
+    return (f==='all'?x.nAll:f==='au'?x.nAu:f==='ti'?x.nTi:f==='sec'?x.nSec:x.nPo).includes(q)});
+  if(state.sort==='vd')r.sort((a,b)=>VOLS.indexOf(b.v)-VOLS.indexOf(a.v)||a.o-b.o);
+  else if(state.sort==='au')r.sort((a,b)=>(a.au||'〿').localeCompare(b.au||'〿','ja')||a.o-b.o);
+  else r.sort((a,b)=>a.o-b.o);
+  return r}
+function render(){
+  const r=apply(),qq=state.q.trim();
+  $('count').textContent=`${r.length.toLocaleString()} 件`+(r.length>shown?`（${shown}件まで表示）`:'');
+  $('list').innerHTML=r.slice(0,shown).map(x=>x.poem?
+   `<li class="it"><div class="vol"><b>${vname(x.v)}</b>${esc(x.pg)}頁</div><div><span class="tag poem">${esc(x.f)}</span><span class="poemtxt">${hl(x.t,qq)}</span>${x.s?`<div class="meta">詞書：${hl(x.s,qq)}</div>`:''}<div class="meta"><button type="button" class="au" data-au="${esc(x.au)}">${hl(x.au,qq)}</button>${x.sel?`　選：${esc(x.sel)}`:''}　文芸欄　${plink(x.v,x.pg)}</div></div></li>`:
+   `<li class="it"><div class="vol"><b>${vname(x.v)}</b>${esc(x.pg)}${/^\d/.test(x.pg)?'頁':''}</div><div><span class="tag">${esc(x.k)}</span><span class="ti">${hl(x.t,qq)}${x.s?` <span class="sub">— ${hl(x.s,qq)}</span>`:''}</span><div class="meta">${x.au?x.auList.map(n=>`<button type="button" class="au" data-au="${esc(n)}">${hl(n,qq)}</button>`).join('・')+(x.aux?`<span>（${esc(x.aux)}）</span>`:'')+'　':''}${hl(x.sec,qq)}　${plink(x.v,x.pg)}</div></div></li>`).join('');
+  $('more').hidden=r.length<=shown;
+  document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',state.kinds.has(b.dataset.k)));
+  $('q').value=state.q;$('fld').value=state.fld;$('from').value=state.from;$('to').value=state.to;$('sort').value=state.sort;
+  save();
+}
+function tab(id){for(const t of['res','au','vol','note']){$('t-'+t).setAttribute('aria-selected',t===id);$('p-'+t).hidden=t!==id}}
+function authors(){
+  const m=new Map();for(const x of rows)for(const n of (x.poem?[x.au]:x.auList)){if(!n)continue;const k=norm(n);const e=m.get(k)||{n,c:0};e.c++;m.set(k,e)}
+  return [...m.values()].sort((a,b)=>b.c-a.c||a.n.localeCompare(b.n,'ja'))}
+let AU=[];
+function renderAu(){const f=norm($('auf').value);$('aulist').innerHTML=AU.filter(a=>!f||norm(a.n).includes(f)).map(a=>`<button type="button" class="au-b" data-au="${esc(a.n)}">${esc(a.n)}<span>${a.c}件</span></button>`).join('')}
+function renderVol(){$('vlist').innerHTML=VOLS.slice().reverse().map(v=>{const n=rows.filter(x=>x.v===v&&!x.poem).length,p=rows.filter(x=>x.v===v&&x.poem).length;
+  return `<div class="vc"><button type="button" class="vb" data-v="${v}"><b>${vname(v)}</b>${vyear(v)}年1月発行${v==='R09'?'予定':''}<br>${esc(VINFO[v])}<br><i>${n}記事</i>${p?`・<i>${p}首</i>`:''}</button><a class="pdf" href="${furl(v)}" target="_blank" rel="noopener">PDFを開く</a></div>`}).join('')}
+function setAuthor(n){state.q=n;state.fld='au';shown=60;tab('res');render();scrollTo({top:0})}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-au]');if(a){setAuthor(a.dataset.au);return}
+  const v=e.target.closest('[data-v]');if(v){state.from=state.to=v.dataset.v;state.q='';state.kinds.clear();shown=200;tab('res');render();scrollTo({top:0});return}
+  const c=e.target.closest('.chip');if(c){const k=c.dataset.k;state.kinds.has(k)?state.kinds.delete(k):state.kinds.add(k);shown=60;render()}});
+let tm;$('q').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>{state.q=e.target.value;shown=60;tab('res');render()},150)});
+for(const id of['fld','from','to','sort'])$(id).addEventListener('change',e=>{state[id]=e.target.value;shown=60;render()});
+$('reset').addEventListener('click',()=>{state={q:'',fld:'all',from:'H10',to:'R09',kinds:new Set(),sort:'v'};shown=60;render()});
+$('more').addEventListener('click',()=>{shown+=200;render()});
+$('auf').addEventListener('input',renderAu);
+for(const t of['res','au','vol','note'])$('t-'+t).addEventListener('click',()=>tab(t));
+$('copy').addEventListener('click',async()=>{const r=apply();const head='巻\t頁\t種別\t題名\t副題\t筆者・作者\t欄';
+  const txt=[head,...r.map(x=>[vname(x.v),x.pg,x.poem?x.f:x.k,x.t,x.s,x.au+(x.aux?`（${x.aux}）`:''),x.sec].join('\t'))].join('\n');
+  try{await navigator.clipboard.writeText(txt);$('copy').textContent=`${r.length}件をコピーしました`}catch(err){$('copy').textContent='コピーできませんでした'}
+  setTimeout(()=>$('copy').textContent='結果をコピー（表計算用）',2500)});
+addEventListener('claude:export',e=>e.detail.setRows('#list',apply().map(x=>({巻:vname(x.v),頁:x.pg,種別:x.poem?x.f:x.k,題名:x.t,副題:x.s,筆者:x.au,欄:x.sec}))));
+fetch('data.json').then(r=>r.json()).then(d=>{
+  let o=0;
+  for(const [v,sec,k,t,s,au,pg] of d.a){const names=au.replace(/（[^）]*）/g,'').split(/[・、]/).map(z=>z.trim()).filter(Boolean);const aux=(au.match(/（([^）]*)）/)||[])[1]||'';
+    rows.push({v,sec,k,t,s,au:names.join('・'),auList:names,aux,pg,o:VOLS.indexOf(v)*1e5+pnum(pg)*10+(o++%10),poem:false,nAu:norm(au),nTi:norm(t+s),nSec:norm(sec),nPo:'',nAll:norm([sec,k,t,s,au].join(' '))})}
+  for(const [v,f,au,t,s,sel,pg] of d.p){rows.push({v,f,k:'詩歌',t,s,au,sel,pg,sec:'文芸',o:VOLS.indexOf(v)*1e5+pnum(pg)*10+5,poem:true,nAu:norm(au),nTi:'',nSec:'文芸',nPo:norm(t+s),nAll:norm([f,au,t,s,sel].join(' '))})}
+  rows.sort((a,b)=>a.o-b.o);rows.forEach((x,i)=>x.o=i);
+  AU=authors();$('nA').textContent=d.a.length;$('nP').textContent=d.p.length;$('nW').textContent=AU.length;
+  renderAu();renderVol();render();
+}).catch(()=>{$('count').textContent='データを読み込めませんでした。ページを開き直してください。'});
+}
+</script>
+</body>
+</html>
