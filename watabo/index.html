@@ -81,6 +81,8 @@ nav.tabs button[aria-selected=true]{border-color:var(--red);color:var(--red);fon
 .poemtxt{font-family:"Noto Serif JP",serif;font-size:17px;line-height:1.7}
 mark{background:light-dark(#ffe58a,#6b5a10);color:inherit;padding:0 1px}
 #more{margin:16px 0 40px}
+#cond{margin:0 0 8px;padding:10px 12px;background:var(--gold);border-radius:8px;font-size:15px}
+#cond button{margin-left:8px;border:1px solid var(--red);background:var(--card);color:var(--red);border-radius:6px;padding:6px 10px;min-height:36px;cursor:pointer;font-size:14px}
 @media(max-width:600px){.it{grid-template-columns:1fr}.vol b{display:inline;margin-right:6px}}
 </style>
 <main class="wrap">
@@ -90,7 +92,7 @@ mark{background:light-dark(#ffe58a,#6b5a10);color:inherit;padding:0 1px}
 <button role="tab" id="t-vol" aria-selected="false">巻一覧</button>
 <button role="tab" id="t-note" aria-selected="false">凡例・注記</button>
 </nav>
-<section id="p-res"><p id="count">読み込み中…</p><ul class="list" id="list"></ul><button class="btn ghost" id="more" type="button" hidden>さらに表示</button></section>
+<section id="p-res"><p id="count">読み込み中…</p><p id="cond" hidden></p><ul class="list" id="list"></ul><button class="btn ghost" id="more" type="button" hidden>さらに表示</button></section>
 
 <style>
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin:16px 0 40px}
@@ -147,7 +149,7 @@ const norm=s=>(s||'').normalize('NFKC').replace(/[髙﨑齊齋眞邊邉澤國廣
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=i=>document.getElementById(i);
 let rows=[],shown=60,state={q:'',fld:'all',from:'H10',to:'R09',kinds:new Set(),sort:'v'};
-try{const s=JSON.parse(localStorage.getItem('wbidx')||'null');if(s){Object.assign(state,s);state.kinds=new Set(s.kinds||[])}}catch(e){}
+try{const s=JSON.parse(localStorage.getItem('wbidx')||'null');if(s){Object.assign(state,s);state.kinds=new Set(s.kinds||[]);if(state.from===state.to&&!state.q)state.vp=true}}catch(e){}
 const save=()=>{try{localStorage.setItem('wbidx',JSON.stringify({...state,kinds:[...state.kinds]}))}catch(e){}};
 const opt=VOLS.map(v=>`<option value="${v}">${vname(v)}</option>`).join('');
 $('from').innerHTML=opt;$('to').innerHTML=opt;
@@ -173,6 +175,12 @@ function render(){
    `<li class="it"><div class="vol"><b>${vname(x.v)}</b>${esc(x.pg)}頁</div><div><span class="tag poem">${esc(x.f)}</span><span class="poemtxt">${hl(x.t,qq)}</span>${x.s?`<div class="meta">詞書：${hl(x.s,qq)}</div>`:''}<div class="meta"><button type="button" class="au" data-au="${esc(x.au)}">${hl(x.au,qq)}</button>${x.sel?`　選：${esc(x.sel)}`:''}　文芸欄　${plink(x.v,x.pg)}</div></div></li>`:
    `<li class="it"><div class="vol"><b>${vname(x.v)}</b>${esc(x.pg)}${/^\d/.test(x.pg)?'頁':''}</div><div><span class="tag">${esc(x.k)}</span><span class="ti">${hl(x.t,qq)}${x.s?` <span class="sub">— ${hl(x.s,qq)}</span>`:''}</span><div class="meta">${x.au?x.auList.map(n=>`<button type="button" class="au" data-au="${esc(n)}">${hl(n,qq)}</button>`).join('・')+(x.aux?`<span>（${esc(x.aux)}）</span>`:'')+'　':''}${hl(x.sec,qq)}　${plink(x.v,x.pg)}</div></div></li>`).join('');
   $('more').hidden=r.length<=shown;
+  const c=[];if(state.from!=='H10'||state.to!=='R09')c.push(state.from===state.to?`巻：${vname(state.from)}だけ`:`巻：${vname(state.from)}〜${vname(state.to)}`);
+  if(state.kinds.size)c.push('種別：'+[...state.kinds].join('・'));
+  if(state.fld!=='all'&&state.q)c.push('項目：'+$('fld').selectedOptions[0]?.textContent);
+  $('cond').hidden=!c.length;
+  $('cond').innerHTML=c.length?`絞り込み中（${esc(c.join('、'))}）<button type="button" id="clr">絞り込みを外して全巻から探す</button>`:'';
+  if(!r.length&&c.length)$('count').textContent='0 件　― 絞り込みを外すと見つかるかもしれません';
   document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',state.kinds.has(b.dataset.k)));
   $('q').value=state.q;$('fld').value=state.fld;$('from').value=state.from;$('to').value=state.to;$('sort').value=state.sort;
   save();
@@ -186,12 +194,13 @@ function renderAu(){const f=norm($('auf').value);$('aulist').innerHTML=AU.filter
 function renderVol(){$('vlist').innerHTML=VOLS.slice().reverse().map(v=>{const n=rows.filter(x=>x.v===v&&!x.poem).length,p=rows.filter(x=>x.v===v&&x.poem).length;
   return `<div class="vc"><button type="button" class="vb" data-v="${v}"><b>${vname(v)}</b>${vyear(v)}年1月発行${v==='R09'?'予定':''}<br>${esc(VINFO[v])}<br><i>${n}記事</i>${p?`・<i>${p}首</i>`:''}</button><a class="pdf" href="${furl(v)}" target="_blank" rel="noopener">PDFを開く</a></div>`}).join('')}
 function setAuthor(n){state.q=n;state.fld='au';shown=60;tab('res');render();scrollTo({top:0})}
-document.addEventListener('click',e=>{const a=e.target.closest('[data-au]');if(a){setAuthor(a.dataset.au);return}
-  const v=e.target.closest('[data-v]');if(v){state.from=state.to=v.dataset.v;state.q='';state.kinds.clear();shown=200;tab('res');render();scrollTo({top:0});return}
+document.addEventListener('click',e=>{if(e.target.id==='clr'){state.from='H10';state.to='R09';state.kinds.clear();state.fld='all';state.vp=false;shown=60;render();return}
+  const a=e.target.closest('[data-au]');if(a){setAuthor(a.dataset.au);return}
+  const v=e.target.closest('[data-v]');if(v){state.from=state.to=v.dataset.v;state.vp=true;state.q='';state.kinds.clear();shown=200;tab('res');render();scrollTo({top:0});return}
   const c=e.target.closest('.chip');if(c){const k=c.dataset.k;state.kinds.has(k)?state.kinds.delete(k):state.kinds.add(k);shown=60;render()}});
-let tm;$('q').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>{state.q=e.target.value;shown=60;tab('res');render()},150)});
+let tm;$('q').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>{state.q=e.target.value;if(state.vp&&state.q){state.from='H10';state.to='R09';state.vp=false}shown=60;tab('res');render()},150)});
 for(const id of['fld','from','to','sort'])$(id).addEventListener('change',e=>{state[id]=e.target.value;shown=60;render()});
-$('reset').addEventListener('click',()=>{state={q:'',fld:'all',from:'H10',to:'R09',kinds:new Set(),sort:'v'};shown=60;render()});
+$('reset').addEventListener('click',()=>{state={q:'',fld:'all',from:'H10',to:'R09',kinds:new Set(),sort:'v',vp:false};shown=60;render()});
 $('more').addEventListener('click',()=>{shown+=200;render()});
 $('auf').addEventListener('input',renderAu);
 for(const t of['res','au','vol','note'])$('t-'+t).addEventListener('click',()=>tab(t));
