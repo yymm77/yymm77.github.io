@@ -31,7 +31,7 @@ header p{margin:8px 0 0;font-size:16px;opacity:.95}
 </style>
 <header><div class="wrap">
 <h1>わたし達の防衛講座 総目録</h1>
-<p>平成10年版（創刊号）から令和9年版（創刊30年記念・制作中）まで、全30冊の目次と文芸欄を一つにまとめた索引です。</p>
+<p>平成10年版（創刊号）から令和9年版（創刊30年記念特集号）まで、全30冊の目次と文芸欄を一つにまとめた索引です。</p>
 <div class="stats"><span><b>30</b>冊</span><span><b id="nA">—</b>記事</span><span><b id="nP">—</b>首（短歌・俳句・川柳）</span><span><b id="nW">—</b>名の筆者</span></div>
 </div></header>
 
@@ -131,7 +131,7 @@ a.pdf{color:var(--red);font-size:14px;white-space:nowrap;display:inline-block;pa
 <ul>
 <li><b>平成12年版</b>：スキャンに目次の頁がないため、本文の各記事の扉から拾いました。</li>
 <li><b>「PDFを開く」</b>：Googleドライブのその巻を開きます（三原さんのアカウントで開けます）。ドライブでは頁を指定して開けないため、表示した「PDFの◯ページ目」を頼りに進んでください。PDFの頁は、平成12年版・平成25年版・平成26年版では印刷頁と同じ、ほかの巻では印刷頁＋2です（12冊で本文と照らして確かめ、残りは目次・巻頭言の位置から割り出しています）。</li>
-<li><b>令和9年版（制作中）</b>：目次の柱が「令和8年わたし達の防衛講座」のままです。「機関誌創刊三〇年」の号で、令和8年度の活動を載せているので、「令和9年」の誤りではないかと思われます。</li>
+<li><b>令和9年版</b>：目次の柱（頁上部の題）が「令和8年わたし達の防衛講座」と印刷されていて、前号の令和8年版と同じ表記になっています。この号は「機関誌創刊三〇年」の号で、令和8年度の活動を載せています。</li>
 <li><b>松原茂弘／松原重弘</b>：平成10年版・平成26年版では「茂弘」、令和3年版の再掲載では「重弘」と印刷されています。</li>
 <li><b>岡崎布喜子／布貴子</b>：平成29年版だけ「布貴子」と読めます。</li>
 <li><b>川田眞佐子／真佐子</b>：令和6年版は「真佐子」と印刷されています（検索では同じ人として出ます）。</li>
@@ -145,7 +145,7 @@ a.pdf{color:var(--red);font-size:14px;white-space:nowrap;display:inline-block;pa
 {
 const KINDS=['巻頭言','講演','寄稿','会員の発言','報告','詩歌','祝辞','記念記事','追悼','書評','資料','再掲載','グラビア','表紙写真説明','会務','広告','編集後記'];
 const VOLS=['H10','H11','H12','H13','H14','H15','H16','H17','H18','H19','H20','H21','H22','H23','H24','H25','H26','H27','H28','H29','H30','H31','R02','R03','R04','R05','R06','R07','R08','R09'];
-const VINFO={H10:'本部直轄郷友会 新春特集号',H11:'本部直轄郷友会 新春特集号',H12:'東京都支部',H13:'(社)日本郷友連盟東京都支部 新春特集号',H14:'東京都支部 新春特集号',H15:'東京都支部 新春特集号',H16:'東京都支部 新春特集号',H17:'東京都郷友会 17年新春特集号',H18:'東京都郷友会 18年新春特集号',H19:'東京都郷友会 19年新春特集号',H20:'東京都郷友会',H21:'東京都郷友会',H22:'東京都郷友会',H23:'東京都郷友会',H24:'東京都郷友会',H25:'東京都郷友会',H26:'東京都郷友会 創立60周年記念特集号',H27:'東京都郷友会',H28:'東京都郷友会',H29:'(一社)東京郷友連盟 機関誌創刊20年記念特集号',H30:'(一社)東京郷友連盟',H31:'(一社)東京郷友連盟',R02:'(一社)東京郷友連盟',R03:'(一社)東京郷友連盟',R04:'(一社)東京郷友連盟',R05:'(一社)東京郷友連盟',R06:'(一社)東京郷友連盟',R07:'(一社)東京郷友連盟',R08:'(一社)東京郷友連盟',R09:'(一社)東京郷友連盟 機関誌創刊30年記念特集号（制作中）'};
+const VINFO={H10:'本部直轄郷友会 新春特集号',H11:'本部直轄郷友会 新春特集号',H12:'東京都支部',H13:'(社)日本郷友連盟東京都支部 新春特集号',H14:'東京都支部 新春特集号',H15:'東京都支部 新春特集号',H16:'東京都支部 新春特集号',H17:'東京都郷友会 17年新春特集号',H18:'東京都郷友会 18年新春特集号',H19:'東京都郷友会 19年新春特集号',H20:'東京都郷友会',H21:'東京都郷友会',H22:'東京都郷友会',H23:'東京都郷友会',H24:'東京都郷友会',H25:'東京都郷友会',H26:'東京都郷友会 創立60周年記念特集号',H27:'東京都郷友会',H28:'東京都郷友会',H29:'(一社)東京郷友連盟 機関誌創刊20年記念特集号',H30:'(一社)東京郷友連盟',H31:'(一社)東京郷友連盟',R02:'(一社)東京郷友連盟',R03:'(一社)東京郷友連盟',R04:'(一社)東京郷友連盟',R05:'(一社)東京郷友連盟',R06:'(一社)東京郷友連盟',R07:'(一社)東京郷友連盟',R08:'(一社)東京郷友連盟',R09:'(一社)東京郷友連盟 機関誌創刊30年記念特集号'};
 const FILE={H10:'1NwRzoCke9d2NqKpt49LHTj-rKIUzqiPP',H11:'1tS3BK4liy8_Y3Aij5_cB_NbMUWU6K3v1',H12:'1aNd0WLuOZ4M6JKQDi4l4VbYOwO7lJgc4',H13:'1E2GtAuZImGAhLiRL89uq_b3OMMUz2xnp',H14:'1-GhQ-Mf1WpR8-5WAybGYClzjf3BPTRbH',H15:'10oPtIw9XHZAjM5slTs50DKM9vJYM8qHj',H16:'17d13mDY900MUlm5jsrDYZb3_w7cHqdDT',H17:'1JxOJHtARvpJ301PB-EiKGg2jkxYu7M16',H18:'1ysb6jlWer7P8P4-kXR9SUVFuNiOFFTzH',H19:'1mzDZxSCqqRECWxYKPXngKd4gK2zUb1dG',H20:'1Br9vsBUt1xV7r2giSGlmtFOnYqNpC6P0',H21:'1XazXLbaw8PnPnRFCXeulnVsM6m4RZVlO',H22:'1ISjE20Mesji8C6EL8r--4DkJ_tCIJ8cW',H23:'1Ey_DQyckG4Zf9IYUE7YK6yMVcSSrxSu3',H24:'1Joo1tCqMqI0ISsn_igY7lILl6zKg8rzD',H25:'1T3xaudkFlEsUaVqFb1CwcjOTXU9HGnEv',H26:'1dEaH5tg7WvPZsJZSj65C0eCeD2gfv-Ha',H27:'1cRzQr0p5nHNHaIm_X9t0KG_iGUVlU2lR',H28:'1szJxVdnFTvfO7g2h5LHXBTF94TvhSYEO',H29:'1ZmcJAUP9dYOwGx7wmQ4ngDxtm1APTEFj',H30:'18Uy2R6YyRvQUttZeDzNoClmuTMWf2wem',H31:'1mQ7pbDSXZ9kL3Hdifwi_Hfa23P8w4lAn',R02:'1NVSXrqd9XQXpTjz0XG1ynb9eSw2t6swd',R03:'1x3hYgv5iklfFuWpjOJLhi0jkAPXPvilJ',R04:'1G-D5MzCXH2cqsqFcbJl55t5yi0-KPMCp',R05:'1I_l5wptj_SlbYf0cFgceKwwJm1aXE8kp',R06:'1H1KUKUD8mtVg-bpu9TZR3N8MhmrvH-mO',R07:'1NlKbIZg82Zd03DB-eJ6HGQDpZuuJDSVm',R08:'1nMDeF7RrPA_NYk6ZUh0yFWlP_8Hg1QMF',R09:'1Q_SjMBL1Rh3CrcvS5QIXqaRjpTQwXyGf'};
 const OFF=v=>(v==='H12'||v==='H25'||v==='H26')?0:2;
 const furl=v=>'https://drive.google.com/file/d/'+FILE[v]+'/view';
@@ -201,7 +201,7 @@ function authors(){
 let AU=[];
 function renderAu(){const f=norm($('auf').value);$('aulist').innerHTML=AU.filter(a=>!f||norm(a.n).includes(f)).map(a=>`<button type="button" class="au-b" data-au="${esc(a.n)}">${esc(a.n)}<span>${a.c}件</span></button>`).join('')}
 function renderVol(){$('vlist').innerHTML=VOLS.slice().reverse().map(v=>{const n=rows.filter(x=>x.v===v&&!x.poem).length,p=rows.filter(x=>x.v===v&&x.poem).length;
-  return `<div class="vc"><button type="button" class="vb" data-v="${v}"><b>${vname(v)}</b>${vyear(v)}年1月発行${v==='R09'?'予定':''}<br>${esc(VINFO[v])}<br><i>${n}記事</i>${p?`・<i>${p}首</i>`:''}</button><a class="pdf" href="${furl(v)}" target="_blank" rel="noopener">PDFを開く</a></div>`}).join('')}
+  return `<div class="vc"><button type="button" class="vb" data-v="${v}"><b>${vname(v)}</b>${vyear(v)}年1月発行<br>${esc(VINFO[v])}<br><i>${n}記事</i>${p?`・<i>${p}首</i>`:''}</button><a class="pdf" href="${furl(v)}" target="_blank" rel="noopener">PDFを開く</a></div>`}).join('')}
 function setAuthor(n){state.q=n;state.fld='au';state.from='H10';state.to='R09';state.vp=false;shown=60;tab('res');render();scrollTo({top:0});notify(true)}
 document.addEventListener('click',e=>{if(e.target.id==='clr'){state.from='H10';state.to='R09';state.kinds.clear();state.fld='all';state.vp=false;shown=60;render();return}
   const a=e.target.closest('[data-au]');if(a){setAuthor(a.dataset.au);return}
