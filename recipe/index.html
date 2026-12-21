@@ -86,6 +86,18 @@
   .lang a.on{color:var(--kon);font-weight:bold;border-bottom:2px solid var(--kin);}
   .latin{display:block;font-size:12.5px;font-style:italic;color:var(--kogecha);font-weight:normal;}
   .jpnote{font-size:13px;color:var(--shu);margin:4px 0 0;}
+  .bun{background:#fff;border:1px solid #e2d9c3;border-bottom:1px dashed #e2d9c3;padding:8px 12px 7px;font-size:14px;}
+  .bun .row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 5px;margin:2px 0;}
+  .bun .lb{color:var(--kon);font-weight:bold;min-width:5.5em;}
+  .bun button{font:inherit;font-size:13.5px;background:#fff;color:var(--kon);border:1px solid var(--kon);border-radius:14px;padding:0 11px;cursor:pointer;line-height:1.8;}
+  .bun button:hover{background:var(--usu);}
+  .bun button.on{background:var(--kon);color:#fff;}
+  .bun input{width:4.2em;font:inherit;font-size:14px;padding:0 6px;border:1px solid #c9bfa6;border-radius:4px;background:var(--washi);}
+  .bun .base{font-size:12.5px;color:var(--kogecha);}
+  .bun .now{color:var(--shu);margin-top:5px;font-size:13.5px;}
+  .bun .bnote{font-size:12px;color:var(--kogecha);line-height:1.65;margin-top:2px;}
+  .bun button.keep{border-radius:4px;margin-top:5px;color:var(--shu);border-color:var(--shu);}
+  .shosai .txt b.bq{color:var(--shu);}
   .foot{margin-top:40px;border-top:1px solid var(--kin);padding-top:14px;font-size:13.5px;color:var(--kogecha);}
   .shomei{margin-top:8px;}
   @media (max-width:520px){h1{font-size:23px;} .wrap{padding:16px 12px 48px;} .shosai{padding:18px 14px;}}
@@ -98,6 +110,9 @@
     .tojiru,.btns,.video,.banner button{display:none !important;}
     .shosai .txt{border:0;padding:0 0 0 4px;}
     .moto{border:0;padding:0;}
+    .bun{border:0;padding:0 0 4px 4px;}
+    .bun .row,.bun .bnote,.bun .keep{display:none !important;}
+    .shosai .txt b.bq{color:#000;}
     .moto a{color:#000;text-decoration:none;}
   }
 </style>
@@ -196,6 +211,11 @@ ja:{doctitle:'レシピ帖 ｜ おてんとうさまの下で',home:'おてん�
  t_sent:'メールの画面が開きます。開かないときは「文面をコピーする」を押し、<b>{0}</b> あてに、ご自分のメールで送ってください。',
  t_copied:'文面をコピーしました。ご自分のメールに貼りつけて、<b>{0}</b> あてに送ってください。件名は「{1}」としてください。',
  t_copy_fb:'下の文面をすべて選んでコピーし、<b>{0}</b> あてに送ってください。',subj_label:'件名',
+ b_title:'分量を変える',b_half:'半分',b_orig:'元の量',b_x:'{0}倍',b_free:'ほかの倍率',b_free_suf:'倍',b_nin:'人数',b_ninb:'{0}{1}',b_kata:'丸い型',b_base_nin:'（元は {0}{1}）',b_base_kata:'（元は {0}cm）',b_was:'元は {0}',
+ b_now:'いまは元の量の {0} 倍で表示しています。',b_now_nin:'いまは {0}{1}（元の量の {2} 倍）で表示しています。',b_now_kata:'いまは直径 {0}cm の型に合わせて、元の量の {1} 倍で表示しています。',
+ b_note:'数字の付いた材料だけを計算し直し、色を変えています。適量・少々など数字のないもの、作り方の中の分量や時間は元のままです。卵などは半端になることがあるので、様子をみて加減してください。',
+ b_kata_note:'型の大きさを変えると焼き時間も変わります。焼き色と竹串で確かめてください。',b_big_note:'量が増えると、鍋やボウルの大きさ、火の通る時間も変わります。',
+ b_keep:'この分量で自分用に残す',e_sub_bun:'計算し直した分量を入れてあります。好みに直してから保存してください。',
  rei_words:['鶏肉','豚肉','牛肉','鮭','卵','じゃがいも','玉ねぎ','キャベツ','トマト','きのこ','かぼちゃ','りんご']},
 en:{doctitle:'Recipe Notebook | Under and With the Sun',home:'Under and With the Sun',title:'Recipe Notebook',lead:'Type in what you have in your kitchen, or the dish you want to make, and find a recipe.',
  q_label:'Type ingredients, or the name of a dish',q_ph:'e.g. salmon pumpkin / tonjiru / cookie',q_hint:'Search by ingredients, by dish (tonjiru, curry…) or by kind (dessert, Chinese…). Separate words with spaces or commas, in English or in Japanese.',
@@ -234,6 +254,11 @@ en:{doctitle:'Recipe Notebook | Under and With the Sun',home:'Under and With the
  t_sent:'Your email app will open. If it does not, press “Copy the text” and send it to <b>{0}</b> from your own email.',
  t_copied:'Copied. Paste it into your email and send it to <b>{0}</b>, with the subject “{1}”.',
  t_copy_fb:'Select all the text below, copy it, and send it to <b>{0}</b>.',subj_label:'Subject',
+ b_title:'Change the amount',b_half:'Half',b_orig:'Original',b_x:'×{0}',b_free:'Other',b_free_suf:'times',b_nin:'Servings',b_ninb:'{0}',b_kata:'Round tin',b_base_nin:'(original: {0})',b_base_kata:'(original: {0} cm)',b_was:'Original: {0}',
+ b_now:'Showing ×{0} of the original amounts.',b_now_nin:'Showing {0} servings (×{2} of the original).',b_now_kata:'Showing amounts for a {0} cm tin (×{1} of the original).',
+ b_note:'Only ingredients with numbers are recalculated, and they are shown in colour. Amounts without numbers (“to taste”, “a little”) and amounts or times inside the method stay as they were. Eggs and the like may come out in halves, so adjust as you go.',
+ b_kata_note:'A different tin size changes the baking time. Check the colour and test with a skewer.',b_big_note:'Larger amounts need a bigger pan or bowl and may take longer to cook.',
+ b_keep:'Save these amounts as your own',e_sub_bun:'The recalculated amounts are filled in. Adjust them to your taste, then save.',
  rei_words:['chicken','pork','beef','salmon','egg','potato','onion','cabbage','tomato','mushroom','pumpkin','apple']}
 };
 let L=(()=>{try{const q=new URLSearchParams(location.search).get('lang');if(q==='ja'||q==='en')return q;const s=localStorage.getItem('recipe-cho-lang');if(s)return s;}catch(e){}
@@ -351,11 +376,127 @@ function hl(t,ws){t=t||'';let s=esc(t);if(!ws.length)return s;
   const k=kana(t);const marks=new Array(t.length).fill(false);
   ws.forEach(w=>iikae(w).forEach(a=>{if(!a)return;let i=k.indexOf(a);while(i>=0){for(let j=i;j<i+a.length;j++)marks[j]=true;i=k.indexOf(a,i+a.length);}}));
   if(k.length!==t.length)return s;let out='',on=false;for(let i=0;i<t.length;i++){if(marks[i]&&!on){out+='<mark>';on=true;}if(!marks[i]&&on){out+='</mark>';on=false;}out+=esc(t[i]);}if(on)out+='</mark>';return out;}
+// ---- 分量の計算し直し（材料の数字だけを、倍率に合わせて直す） ----
+const ZEN=s=>s.replace(/[０-９．／]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0));
+const B_NUM='\\d+(?:\\.\\d+)?(?:と\\d+\\/\\d+|\\/\\d+)?';
+const B_RANGE=`(${B_NUM})(?:\\s*([〜～~\\-－])\\s*(${B_NUM}))?`;
+const B_SPOON='小さじ|大さじ|小匙|大匙|こさじ|おおさじ|tsp|tbsp';
+const B_PRE=`${B_SPOON}|カップ`;
+const B_UNIT='kg|mg|gr|g|ｇ|ml|mL|ｍｌ|㎖|cc|ｃｃ|㏄|リットル|ℓ|L|カップ|個分|個|本分|本|枚分|枚|片|かけ|袋|パック|杯分|杯|切れ|粒|枝|缶|振り|ふり|束|合|尾|玉|株|膳|匹|丁|箱|房|さや|台分|台|人前|人分|つまみ|滴|節|斤|cups|cup|tbsp|tsp|oz|lb';
+const B_RE=new RegExp(`(${B_PRE})\\s*${B_RANGE}(?![\\d個本枚杯分台])|${B_RANGE}\\s*(${B_UNIT})(?![A-Za-zａ-ｚ切])|(?<=[\\s　])${B_RANGE}\\s*$`,'g');
+const B_WEIGHT=/^(kg|mg|gr|g|ｇ|ml|mL|ｍｌ|㎖|cc|ｃｃ|㏄|リットル|ℓ|L|oz|lb)$/;
+function bParse(s){if(!s)return null;let m=s.match(/^(\d+)と(\d+)\/(\d+)$/);if(m)return +m[1]+m[2]/m[3];m=s.match(/^(\d+(?:\.\d+)?)\/(\d+)$/);if(m)return m[1]/m[2];return parseFloat(s);}
+// 台所で使う分数に丸める（1と1/2、2/3 など）
+function bFrac(v,kind,jp){
+  if(v<=0)return '0';
+  const fr=kind==='count'?(v<1?[1/4,1/3,1/2,2/3,3/4,1]:[0,1/2,1]):(v<1?[1/8,1/4,1/3,1/2,2/3,3/4,1]:[0,1/4,1/3,1/2,2/3,3/4,1]);
+  let n=Math.floor(v),r=v-n,best=fr[0];fr.forEach(x=>{if(Math.abs(x-r)<Math.abs(best-r))best=x;});
+  if(best===1){n++;best=0;}
+  const NM={0.125:'1/8',0.25:'1/4',0.5:'1/2',0.75:'3/4'};
+  const f=best===0?'':Math.abs(best-1/3)<1e-9?'1/3':Math.abs(best-2/3)<1e-9?'2/3':NM[best];
+  if(!f)return String(n);if(!n)return f;return n+(jp?'と':' ')+f;
+}
+function bWeight(v){
+  const r=v<1?Math.round(v*10)/10:v<10?Math.round(v*2)/2:v<100?Math.round(v):v<1000?Math.round(v/5)*5:Math.round(v/10)*10;
+  return String(r>0?r:Math.round(v*100)/100);
+}
+function bFmt(v,unit,pre,jp){
+  if(pre)return bFrac(v,'spoon',jp);
+  if(B_WEIGHT.test(unit))return bWeight(v);
+  if(unit==='カップ'||/^(cups?|tbsp|tsp)$/.test(unit))return bFrac(v,'spoon',jp);
+  return bFrac(v,'count',jp);
+}
+// 小さじ・大さじは、量によって言い換える（小さじ3 → 大さじ1、大さじ1/2 → 小さじ1と1/2）
+function bSpoon(pre,v,jp){
+  const big=/大|おおさじ|tbsp/.test(pre),sm=pre==='小匙'?'小匙':pre==='tsp'?'tsp':pre==='こさじ'?'こさじ':'小さじ',bg=pre==='大匙'?'大匙':pre==='tbsp'?'tbsp':pre==='おおさじ'?'おおさじ':'大さじ',sp=/^[a-z]/.test(pre)?' ':'';
+  let tsp=big?v*3:v;
+  if(tsp>=3){const ob=Math.floor(tsp/3+1e-9),rest=tsp-ob*3;
+    if(rest<0.2)return bg+sp+(ob);
+    if(3-rest<0.2)return bg+sp+(ob+1);
+    return bg+sp+ob+(jp?'と':' + ')+sm+sp+bFrac(rest,'spoon',jp);}
+  return sm+sp+bFrac(tsp,'spoon',jp);
+}
+// 材料の文字列から、元の人数や型の大きさを見つける
+function bunInfo(ing){
+  const z=ZEN(ing||''),lines=z.split('\n');const o={};
+  let m=z.match(/(\d+(?:\.\d+)?)\s*(?:[〜～~\-]\s*\d+\s*)?(人前|人分)/);if(m){o.nin=+m[1];o.ninU=m[2];}
+  lines.forEach((ln,i)=>{if(o.kata)return;
+    if(!/(直径|丸型|ケーキ型|タルト型|セルクル|デコレーション型|シフォン型|ホール|型)/.test(ln)||/(パウンド|テリーヌ|角|スクエア|×|x\d|長さ|高さ)/.test(ln))return;
+    const k=ln.match(/(\d+)(?:\s*[〜～~\-]\s*\d+)?\s*(cm|㎝|センチ|ｃｍ)/);if(k&&+k[1]>=8&&+k[1]<=30){o.kata=+k[1];o.kataLine=i;}});
+  return o;
+}
+// 倍率 f で材料を直す。戻り値は [文字, 直したところか, 元の文字] の並び
+function bunScale(ing,f,opt){
+  opt=opt||{};const out=[];const lines=(ing||'').split('\n');
+  lines.forEach((ln,i)=>{
+    if(i)out.push(['\n',false]);
+    if(f===1&&opt.kataNew==null){out.push([ln,false]);return;}
+    const z=ZEN(ln),jp=/[\u3040-\u30ff\u4e00-\u9fff]/.test(ln);
+    // 型の大きさを変えたときは、型の行は直径だけを書き換える
+    if(opt.kataNew!=null&&i===opt.kataLine){
+      const k=z.match(new RegExp('(^|\\D)('+opt.kataOld+')(?=\\s*(?:[〜～~\\-]\\s*\\d+\\s*)?(?:cm|㎝|センチ|ｃｍ))'));
+      if(k){const p=k.index+k[1].length;out.push([ln.slice(0,p),false],[String(opt.kataNew),true,ln.substr(p,k[2].length)],[ln.slice(p+k[2].length),false]);}
+      else out.push([ln,false]);return;}
+    if(f===1||ln.length>60||/[。！？]/.test(ln)){out.push([ln,false]);return;}
+    let last=0;B_RE.lastIndex=0;let m;
+    while((m=B_RE.exec(z))){
+      let pre,a,dash,b,unit;
+      if(m[1]!==undefined){pre=m[1];a=m[2];dash=m[3];b=m[4];}
+      else if(m[5]!==undefined){a=m[5];dash=m[6];b=m[7];unit=m[8];}
+      else{a=m[9];dash=m[10];b=m[11];unit='';}
+      const va=bParse(a)*f,vb=b?bParse(b)*f:null;
+      let s;
+      if(pre&&new RegExp('^('+B_SPOON+')$').test(pre)&&vb==null)s=bSpoon(pre,va,jp);
+      else{const zm=m[0],ia=zm.indexOf(a),fa=bFmt(va,unit,pre,jp);
+        s=zm.slice(0,ia)+fa;let rest=zm.slice(ia+a.length);
+        if(vb!=null){const ib=rest.indexOf(b);s+=rest.slice(0,ib)+bFmt(vb,unit,pre,jp);rest=rest.slice(ib+b.length);}
+        s+=rest;}
+      const orig=ln.substr(m.index,m[0].length);
+      if(m.index>last)out.push([ln.slice(last,m.index),false]);
+      out.push([s,s!==orig,orig]);last=m.index+m[0].length;
+    }
+    if(last<ln.length)out.push([ln.slice(last),false]);
+  });
+  return out;
+}
+function bunPlain(segs){return segs.map(s=>s[0]).join('');}
+
+// 詳細の画面で、分量の切り替えと材料の表示を描き直す
+let SC={id:null,mode:'bai',f:1},VIEW=null,ORIGV=false,BUNTEXT='';
+const fmtF=f=>String(Math.round(f*100)/100);
+function drawBun(){
+  const bar=$('bunBar'),box=$('ingBox');if(!bar||!box||!VIEW)return;
+  const v=VIEW,ws=words();
+  if(!v.ing){bar.style.display='none';box.innerHTML=t('no_ing');return;}
+  const inf=bunInfo(v.ing);
+  if((SC.mode==='nin'&&!inf.nin)||(SC.mode==='kata'&&!inf.kata))SC={id:SC.id,mode:'bai',f:1};
+  const f=SC.mode==='nin'?SC.n/inf.nin:SC.mode==='kata'?Math.pow(SC.d/inf.kata,2):SC.f;
+  const segs=bunScale(v.ing,f,SC.mode==='kata'&&SC.d!==inf.kata?{kataNew:SC.d,kataOld:inf.kata,kataLine:inf.kataLine}:{});
+  BUNTEXT=bunPlain(segs);
+  box.innerHTML=segs.map(x=>x[1]?`<b class="bq" title="${esc(t('b_was',x[2]))}">${hl(x[0],ws)}</b>`:hl(x[0],ws)).join('');
+  const ja=L==='ja',btn=(a,k,val,label,on)=>`<button data-a="${a}" data-${k}="${val}" class="${on?'on':''}">${label}</button>`;
+  let h=`<div class="row"><span class="lb">${t('b_title')}</span>`;
+  [0.5,1,1.5,2,3].forEach(x=>{h+=btn('bai','f',x,x===0.5?t('b_half'):x===1?t('b_orig'):t('b_x',x),SC.mode==='bai'&&SC.f===x);});
+  const own=SC.mode==='bai'&&![0.5,1,1.5,2,3].includes(SC.f);
+  h+=`<span class="base">${t('b_free')}</span><input id="bunIn" inputmode="decimal" value="${own?fmtF(SC.f):''}" aria-label="${t('b_free')}"><span class="base">${t('b_free_suf')}</span></div>`;
+  if(inf.nin){h+=`<div class="row"><span class="lb">${t('b_nin')}</span>`;
+    [1,2,3,4,5,6].forEach(n=>{h+=btn('nin','n',n,t('b_ninb',n,inf.ninU),SC.mode==='nin'?SC.n===n:(SC.mode==='bai'&&SC.f===1&&n===inf.nin));});
+    h+=`<span class="base">${t('b_base_nin',inf.nin,ja?inf.ninU:'')}</span></div>`;}
+  if(inf.kata){h+=`<div class="row"><span class="lb">${t('b_kata')}</span>`;
+    [...new Set([12,15,18,21,24,inf.kata])].sort((a,b)=>a-b).forEach(d=>{h+=btn('kata','d',d,d+'cm',SC.mode==='kata'?SC.d===d:(SC.mode==='bai'&&SC.f===1&&d===inf.kata));});
+    h+=`<span class="base">${t('b_base_kata',inf.kata)}</span></div>`;}
+  if(Math.abs(f-1)>1e-9){
+    h+=`<div class="now">${SC.mode==='nin'?t('b_now_nin',SC.n,ja?inf.ninU:'',fmtF(f)):SC.mode==='kata'?t('b_now_kata',SC.d,fmtF(f)):t('b_now',fmtF(f))}</div>`;
+    h+=`<div class="bnote">${t('b_note')}${SC.mode==='kata'?' '+t('b_kata_note'):''}${f>=2?' '+t('b_big_note'):''}</div>`;
+    if(HOZON&&!ORIGV)h+=`<button class="keep" data-a="bkeep">${t('b_keep')}</button>`;}
+  bar.style.display='';bar.innerHTML=h;
+}
 const SRCNAME2=new Proxy({},{get:(o,k)=>t('src_'+k)});
 let CUR=null;
 // orig=true のときは、自分用に直す前の元のレシピを見せる
 function open_(r,orig){
   CUR=r;const ws=words();const v=orig?r.o:r;
+  if(SC.id!==r.id)SC={id:r.id,mode:'bai',f:1};VIEW=v;ORIGV=!!orig;
   const la=L==='en'?latin(r):'';
   let h=`<button class="tojiru" aria-label="${t('close')}">×</button><h2>${esc(v.name)}${la?`<span class="latin">${esc(la)}</span>`:''}</h2><div class="sub">${SRCNAME2[r.src]}${r.no?'　#'+r.no:''}　／　${CATNAME[r.cat]}</div>`;
   if(r.mine&&!orig)h+=`<div class="banner">${t('bn_edited')}<br><button data-a="orig">${t('see_orig')}</button><button data-a="reset">${t('reset')}</button></div>`;
@@ -368,7 +509,7 @@ function open_(r,orig){
   else if(r.src==='own')h+=`<div class="moto"><b>${t('src_video')}</b><span>${t('no_video_own')}</span></div>`;
   else if(r.src!=='mine'&&r.src!=='hiroba')h+=`<div class="moto"><b>${t('src_video')}</b><span>${t('no_url')}</span></div>`;
   if(r.vid)h+=`<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(r.vid)}" loading="lazy" allowfullscreen title="${esc(v.name)}"></iframe></div>`;
-  h+=`<h3>${t('h_ing')}</h3><div class="txt">${hl(v.ing,ws)||t('no_ing')}</div>`;
+  h+=`<h3>${t('h_ing')}</h3><div class="bun" id="bunBar"></div><div class="txt" id="ingBox"></div>`;
   if(v.how)h+=`<h3>${t('h_how')}</h3><div class="txt">${esc(v.how)}</div>`;
   if(v.wine)h+=`<h3>${t('h_wine')}</h3><div class="txt">${esc(v.wine)}</div>`;
   if(v.note)h+=`<h3>${t('h_note')}</h3><div class="txt">${esc(v.note)}</div>`;
@@ -377,20 +518,20 @@ function open_(r,orig){
   if(!orig&&(r.mine||r.src==='mine'))h+=`<button data-a="toko">${t('toko')}</button>`;
   if(r.url)h+=`<a href="${esc(r.url)}" target="_blank" rel="noopener">${t('open_video')}</a>`;
   if(r.print&&!r.mine)h+=`<a href="../${esc(r.print)}">${t('print_page')}</a>`;
-  else h+=`<button class="pr">${t('print')}</button>`;
+  h+=`<button class="pr">${t('print')}</button>`;
   h+=`<button class="cl">${t('back_list')}</button></div>`;
   if(r.src==='mikuni'||r.src==='archive')h+=`<div class="chui">${t('chui')}</div>`;
-  show(h);if(!String(r.id).startsWith('u'))history.replaceState(null,'','#'+r.id);
+  show(h);drawBun();if(!String(r.id).startsWith('u'))history.replaceState(null,'','#'+r.id);
 }
 function show(h){$('shosai').innerHTML=h;$('bg').classList.add('on');document.body.style.overflow='hidden';$('bg').scrollTop=0;}
 // 書き換えの画面。r が無いときは新しく足す
-function edit_(r){
-  CUR=r||null;const v=r||{name:'',ing:'',how:'',wine:'',note:'',cat:'japanese'};
+function edit_(r,pre){
+  CUR=r||null;const v=r||{name:'',ing:'',how:'',wine:'',note:'',cat:'japanese'};const ing=pre&&pre.ing!=null?pre.ing:v.ing;
   let h=`<button class="tojiru" aria-label="${t('close')}">×</button><h2>${r?(r.src==='mine'?t('rewrite'):t('edit')):t('e_add')}</h2>`;
-  h+=`<div class="sub">${r&&r.src!=='mine'?t('e_sub_edit'):t('e_sub_new')}</div><div class="henshu">`;
+  h+=`<div class="sub">${r&&r.src!=='mine'?t('e_sub_edit'):t('e_sub_new')}${pre?'<br>'+t('e_sub_bun'):''}</div><div class="henshu">`;
   h+=`<label>${t('f_name')}</label><input id="eName" value="${esc(v.name)}">`;
   if(!r||r.src==='mine')h+=`<label>${t('f_cat')}</label><select id="eCat">${CATS.slice(1).map(k=>`<option value="${k}"${k===v.cat?' selected':''}>${t(k)}</option>`).join('')}</select>`;
-  h+=`<label>${t('h_ing')}</label><textarea id="eIng">${esc(v.ing)}</textarea>`;
+  h+=`<label>${t('h_ing')}</label><textarea id="eIng">${esc(ing)}</textarea>`;
   h+=`<label>${t('h_how')}</label><textarea id="eHow" style="min-height:200px">${esc(v.how)}</textarea>`;
   h+=`<label>${t('h_wine')}</label><textarea id="eWine" style="min-height:60px">${esc(v.wine)}</textarea>`;
   h+=`<label>${t('f_notes')}</label><textarea id="eNote" style="min-height:90px">${esc(v.note)}</textarea>`;
@@ -405,7 +546,7 @@ function saveEdit(){
   else if(CUR.src==='mine'){id=CUR.id;const a=MINE.added.find(x=>x.id===id);Object.assign(a,val,{cat:$('eCat').value});}
   else{id=CUR.id;const same=FIELDS.every(f=>(val[f]||'')===(CUR.o[f]||''));if(same)delete MINE.edits[id];else MINE.edits[id]=val;}
   if(!saveMine())return;
-  applyMine();render();const r=DATA.find(x=>x.id===id);msg(t('saved'));if(r)open_(r);else close_();
+  SC.id=null;applyMine();render();const r=DATA.find(x=>x.id===id);msg(t('saved'));if(r)open_(r);else close_();
 }
 function alertMsg(t){let e=document.querySelector('.henshu .msg2');if(!e){e=document.createElement('div');e.className='msg2';e.style.cssText='color:#8b2e2e;margin-top:8px;';document.querySelector('.henshu .kotei').before(e);}e.textContent=t;}
 function close_(){$('bg').classList.remove('on');$('shosai').innerHTML='';document.body.style.overflow='';CUR=null;history.replaceState(null,'',location.pathname);}
@@ -491,9 +632,15 @@ $('bg').addEventListener('click',e=>{
   else if(a==='tsend')tokoSend();
   else if(a==='tcopy')tokoCopy();
   else if(a==='goto'){e.preventDefault();const r=DATA.find(x=>x.id===b.dataset.id);if(r)open_(r);}
+  else if(a==='bai'){SC.mode='bai';SC.f=+b.dataset.f;drawBun();}
+  else if(a==='nin'){SC.mode='nin';SC.n=+b.dataset.n;drawBun();}
+  else if(a==='kata'){SC.mode='kata';SC.d=+b.dataset.d;drawBun();}
+  else if(a==='bkeep')edit_(CUR,{ing:BUNTEXT});
   else if(a==='cancel'){CUR?open_(CUR):close_();}
   else if(a==='del'){const id=CUR.id;if(b.dataset.ok!=='1'){b.dataset.ok='1';b.textContent=t('del2');return;}MINE.added=MINE.added.filter(x=>x.id!==id);if(saveMine()){applyMine();render();msg(t('deleted'));close_();}}
 });
+$('bg').addEventListener('change',e=>{if(e.target.id!=='bunIn')return;const x=bParse(ZEN(e.target.value.trim()).replace(/[×xX倍]/g,''));
+  if(x>0&&x<=50){SC.mode='bai';SC.f=Math.round(x*1000)/1000;}drawBun();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('.henshu'))close_();});
 </script>
 </body>
