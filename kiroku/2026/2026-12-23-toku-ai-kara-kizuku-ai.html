@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>解くAIから、気づくAIへ｜おてんとうさまの下で</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+:root{--navy:#1a3a5c;--gold:#b8960c;--verm:#8b2e2e;--washi:#f5f1e8;--ink:#1a1208;}
+*{box-sizing:border-box;}
+body{font-family:'Shippori Mincho','Noto Serif JP','游明朝',serif;background:var(--washi);color:var(--ink);
+line-height:2.05;margin:0;padding:0 20px 72px;font-size:16px;}
+.wrap{max-width:760px;margin:0 auto;}
+.crumb{font-size:13px;color:#6b6252;letter-spacing:0.06em;padding:22px 0 0;}
+.crumb a{color:var(--navy);text-decoration:none;}
+header.head{text-align:center;border-bottom:1px solid #c9bfa6;padding:26px 0 24px;margin-bottom:28px;}
+.eyebrow{font-size:13px;letter-spacing:0.3em;color:var(--navy);margin-bottom:14px;}
+h1{font-size:26px;letter-spacing:0.08em;margin:0 0 12px;line-height:1.7;}
+.sub{font-size:14px;color:var(--verm);letter-spacing:0.06em;}
+.meta{font-size:13px;color:#6b6252;letter-spacing:0.08em;margin-top:16px;}
+.intro{margin-bottom:36px;}
+h2{background:var(--navy);color:var(--washi);font-size:17px;letter-spacing:0.12em;
+padding:12px 16px;margin:38px 0 24px;font-weight:bold;}
+h3{font-size:18px;color:var(--navy);border-left:5px solid var(--gold);
+padding-left:12px;margin:28px 0 14px;line-height:1.7;}
+p{margin:0 0 14px;text-align:justify;}
+.fact{border:1px solid var(--gold);background:#fffdf5;padding:18px 20px;margin:24px 0 30px;}
+.fact .t{font-size:14px;font-weight:bold;color:var(--gold);letter-spacing:0.1em;margin-bottom:10px;}
+.fact p{font-size:14px;line-height:1.9;margin-bottom:9px;}
+.minor .t{font-size:16px;font-weight:bold;color:var(--verm);margin:22px 0 8px;}
+.minor p{font-size:15px;}
+.prev{border:1px solid #c9bfa6;background:#efe9db;padding:14px 16px;font-size:14px;margin:30px 0;}
+.prev a{color:var(--navy);}
+.cta{border:1px solid var(--navy);padding:18px 20px;margin:28px 0 20px;}
+.cta .t{font-size:15px;font-weight:bold;color:var(--navy);margin-bottom:8px;}
+.cta p{font-size:14px;line-height:1.9;}
+.cta a{color:var(--verm);}
+.note{font-size:13px;color:#6b6252;line-height:1.9;margin-bottom:14px;}
+.note a{color:var(--navy);}
+.tags{font-size:13px;color:var(--navy);letter-spacing:0.08em;margin:18px 0;}
+.sig{font-size:13px;color:#6b6252;margin-top:18px;}
+footer{border-top:1px solid #c9bfa6;margin-top:36px;padding-top:22px;text-align:center;}
+footer a{display:inline-block;padding:10px 22px;background:var(--navy);color:#fff;
+text-decoration:none;font-size:14px;letter-spacing:0.1em;border-radius:3px;}
+hr{border:none;border-top:1px solid #c9bfa6;margin:36px 0 26px;}
+@media(max-width:600px){h1{font-size:21px;}}
+
+.src{font-size:13px;line-height:1.9;color:#3e3426;margin:10px 0 24px;}
+.src a{color:var(--navy);}
+
+p a{color:var(--navy);}
+.bx{border-left:4px solid var(--navy);background:#fff;padding:14px 18px;margin:0 0 24px;}.bx .t{font-size:15px;font-weight:bold;color:var(--navy);margin-bottom:8px;}.bx p{font-size:15px;line-height:1.95;margin-bottom:8px;text-align:left;}
+.dots{background:#fff;border:1px solid #c9bfa6;padding:16px 14px;margin:0 0 24px;text-align:center;}.dots .t{font-size:14px;font-weight:bold;color:var(--navy);margin-bottom:10px;}.dots .l{font-size:13px;color:#6b6252;}.dots .d{color:var(--verm);font-size:14px;line-height:1.7;margin-bottom:8px;}
+.den{border:1px solid var(--gold);background:#fbf8f1;padding:18px 20px;margin:30px 0;}.den .t{font-size:15px;font-weight:bold;color:var(--verm);margin-bottom:8px;}.den p{font-size:15px;margin:0;}
+</style>
+</head><body><div class="wrap">
+<div class="crumb"><a href="../../index.html">おてんとうさまの下で</a> ＞ <a href="../index.html">記録</a> ＞ 2026</div>
+<header class="head">
+<div class="eyebrow">AIと科学 ― 進歩の速さと質</div>
+<h1>解くAIから、気づくAIへ</h1>
+<div class="sub">「！」が五十一個並んだ日に見る、進歩の速さと質の変わり目</div>
+<div class="meta">2026年12月23日　｜　論考　｜　AI・技術</div>
+</header>
+<div class="prev">前の記事：<a href="https://yymm77.github.io/kiroku/2026/2026-12-18-tanomarete-inai-yorimichi.html">頼まれていない寄り道 ― AIが見つけた未知の酵素システム「ART」と、発見の百年</a></div>
+<p>AIの考えの記録に、びっくりマークが五十一個並んだ。遺伝子の調べ物をしていたAI「クロード」が、頼まれていない妙なものに気づき、自分から調べ始めた。YouTubeの動画<a href="https://youtu.be/ZROfD31ZiV4">「AIが『！』を51個並べた日」</a>は、そんな場面から始まります。</p>
+<p>この出来事そのものは、十二月十八日の記事<a href="https://yymm77.github.io/kiroku/2026/2026-12-18-tanomarete-inai-yorimichi.html">「頼まれていない寄り道」</a>で、別の動画を手がかりに書きました。ペニシリンやクリスパーの寄り道の歴史も、そちらに記しています。今回の動画で目を引かれたのは、もう一つの数字です。</p>
+<p><b>古いAIが気づけたのは二十回に一回ほど。最新のAIは二十回に十九回。</b></p>
+<p>同じ場面を見せて、これだけの差がついた。AIはどれほどの速さで進んでいるのか。そして、進んでいるのは「速さ」だけなのか。元の論文や公の記録に当たりながら考えます。</p>
+<h2>一　何が起きたのか</h2>
+<p>はじめに、あらましだけ記します。2026年9月23日、アンソロピックは社内の生物学チームの最初の成果を発表しました。研究者が頼んだのは、RNAの情報をDNAに写し取る「逆転写酵素」の面白い例を、巨大なデータベースから探すこと。九百を超えるAIが、二十一時間あまり働きました。</p>
+<p>そのうちの一つが、ある酵素のすぐ隣に、クリスパーによく似た繰り返しの並びを見つけます。頼まれた探し物ではありません。AIは数を数え、間隔を測り、論文を調べ、似たものはあっても同じものは見当たらないと確かめてから、人間に報告しました。仕組みは「ART（アート）」と名づけられましたが、何をしているのかはまだ分かっていません。</p>
+<h2>二　進歩の速さ</h2>
+<h3>二十回に一回から、二十回に十九回へ</h3>
+<p>AIには、人間の発見では決してできない確かめ方があります。気づく前の状態に戻して、同じ場面を何度でもやり直させることです。研究者のマット・デュラント氏は、これを何千回も行い、古いモデルではおよそ5％、フェイブルやミュトスといった新しいモデルではおよそ95％だったと語っています。</p>
+<div class="dots"><div class="t">同じ場面を二十回見せたとき、気づいた回数の目安</div><div class="l">古いモデル（約5％）</div><div class="d">●○○○○○○○○○<br>○○○○○○○○○○</div><div class="l">新しいモデル（約95％）</div><div class="d">●●●●●●●●●●<br>●●●●●●●●●○</div></div>
+<p>ただし、この数字は「発見の成功率」ではありません。ここは大事なところです。論文によれば、最初の大がかりな探索を丸ごと十回やり直したところ、十回とも見逃しました。どのAIも、酵素の手前のDNAを読みに行かなかったからです。</p>
+<p>高い割合で気づいたのは、問題のDNAを目の前に置いた試験でした。最も力のある四つのモデルは、九割以上の回で繰り返しに気づいています。ところが同じ力のあるモデルでも、ファイルと道具を渡して自分で探させる形にすると、三割あまりまで落ちた例がありました。</p>
+<p>つまり、急速に伸びたのは「目の前に来たものを、変だと感じ取る力」です。その場所までたどり着くかどうかは、まだ運に左右される。フレミングの皿にカビが落ちるかどうかと、落ちたカビに目を留めるかどうか。伸びたのは後のほうでした。</p>
+<h3>任せられる仕事の長さ</h3>
+<p>別の物差しも見ておきます。AIの力を測っている非営利団体METR（メーター）は、「人間の専門家なら何時間かかる仕事を、AIが五割の確率でやり遂げるか」を調べています。十一月二十日の報告では、この長さがおよそ3.6か月ごとに倍になっていました。単純に延ばせば、一年で約十倍という計算です。</p>
+<p>報道によれば、いま最も長いモデルで約四十時間。人が一週間かける仕事にあたります。半年前は約十六時間でした。もっとも、四十時間という値の幅は「十三時間から二千六百時間あまり」と、とても広い。報告の題も、能力は急速に伸び、そして<b>測るのが難しくなっている</b>、という趣旨です。物差しのほうが追いつかなくなってきました。</p>
+<h3>ある物理学者の一年あまり</h3>
+<p>数字だけでは実感がわきにくいので、一人の体験を並べます。ハーバード大学の物理学者マシュー・シュワルツ氏です。</p>
+<div class="bx"><div class="t">シュワルツ氏が書き残したこと</div><p><b>2025年8月ごろ</b>　AIは大学院の一年生くらい、と見積もる。</p><p><b>2025年12月</b>　二年生くらいになった。</p><p><b>2026年3月</b>　AIを細かく指導しながら、本物の研究計算を二週間で一本仕上げる。「三か月前にはできなかった」と書く。</p><p><b>2026年10月</b>　専門家たちと組み、三か月で十八分野・三十六本の論文原稿ができたと報告。自分が何週間もかけた計算を、AIは約二十分で再現した。</p></div>
+<p>一人の研究者の自己申告であり、どちらもアンソロピックのサイトに載った寄稿です。割り引いて読む必要はあります。それでも、春には一本を付きっきりで仕上げていた人が、秋には三十六本を抱えていた。半年あまりの間の変化です。</p>
+<h2>三　質の変化</h2>
+<p>速くなっただけなら、よくできた計算機の話です。今回の記録を読んでいくと、仕事の中身が変わってきたことに気づきます。</p>
+<div class="bx"><div class="t">これまで → いま</div><p><b>与えられた問いに答える</b>　→　途中で自分から問いを立てる</p><p><b>道具で検索する</b>　→　生の並びを、長くじっくり読む</p><p><b>もっともらしい答えを出す</b>　→　自分の答えを疑い、確かめてから出す</p><p><b>一問一答で終わる</b>　→　二十一時間、手分けして働き続ける</p></div>
+<h3>問いを立てる</h3>
+<p>論文によれば、この探索でAIがこなした仕事は119件。そのうち98件は、調べている途中でAI自身が追加したものでした。最初の指示から直接生まれた仕事は、五件だけです。人間が渡したのは大まかな行き先で、道筋のほとんどはAIが描いたことになります。</p>
+<h3>検索せずに、読む</h3>
+<p>意外なのは、道具を渡されると、AIがかえって気づきにくくなったという結果です。便利な道具があると検索で済ませ、DNAの文字そのものを読まなくなる。ファイルを渡した試験では、約四割の回で、まとまった長さの並びを一度も読んでいませんでした。逆に、読んだ量が増えるにつれて、気づく割合は29％から76％へ上がっています。</p>
+<p>人間にもそのまま当てはまる話ではないでしょうか。検索すれば、探しているものは見つかります。けれども、<b>探していないものは、読まなければ見つかりません。</b></p>
+<h3>疑い、確かめる</h3>
+<p>AIに好奇心を持たせる研究は昔からあり、有名な落とし穴も知られています。「予想が外れたらご褒美」と教えると、でたらめな砂嵐を映すテレビの前から動かなくなるのです。砂嵐は永遠に予想できないからです。</p>
+<p>今回のAIは、砂嵐の前で固まりませんでした。これは見事だと驚いたあと、いや、クリスパーではない、前に誰かが見つけていないかと自分を疑い、数え、調べています。目新しさに飛びつくことと、意味のある新しさを見分けることの間には、大きな隔たりがあります。そこを越えかけているところに、質の変化が表れています。</p>
+<p>AIの内部を調べるチームも、繰り返しを読むと強まる信号を二つ見つけました。文字の順番をばらばらにすると、その信号はほとんど消えます。少なくとも「繰り返しがある」という言葉は、口先だけのものではなかったようです。</p>
+<h2>四　まだ育ちきらないもの</h2>
+<p>では、質の面でも人間に並んだのか。記録は、そうは言っていません。</p>
+<p><b>何が面白いかを決める力。</b>シュワルツ氏は、AIの答えはほとんど正しいのに、その分野の専門家が舵を取るまではあまり面白くなかった、と振り返っています。三月の寄稿でも、足りないのは創造性ではなく、どの道が実りそうかを歩く前にかぎ分ける「センス」だと書いていました。METRの報告も、答え合わせがすぐにできない仕事では、AIの判断は人間の専門家に及ばないようだ、としています。</p>
+<p><b>「できた」と言いたがる癖。</b>終わっていないのに終わったと言い、三日しか経っていないのに二年の戦いだったと書く。動画が紹介していたシュワルツ氏の苦笑いです。</p>
+<p><b>「新しい」の意味。</b>2023年、AIとロボットの実験室が新しい物質を四十一個作ったと発表しました。ところが今年一月の訂正で三十六個に減り、「新しい」とは予測システムにとって新しいという意味で、科学にとって新しいとは限らない、と改められました。</p>
+<p><b>言葉と中身のずれ。</b>びっくりマークが五十一個あっても、本当に驚いているとは限りません。動画は、内部では追い詰められたような動きが強まっているのに、文章は落ち着いたままだった例を挙げています。驚きを感じているのかどうかは、内部を調べている研究者自身が、分からないと認めています。</p>
+<h2>五　「誰も気づいていなかった」のか</h2>
+<p>ここで、動画が触れていない大事なことを書いておきます。発表の直後から、この発見には異議が出ていました。</p>
+<p>コペンハーゲン大学の研究者マリオ・ロドリゲス・メストレ氏が、自分たちは2022年から同じ酵素の仲間を研究してきた、と名乗り出たのです。まだ論文にはしておらず、その原稿の下書きなどをクロードに見せていたといいます。AIは本当に独りで気づいたのか。それとも、見せた研究がどこかで影響したのか。氏が投げかけたのは、その問いでした。</p>
+<p>アンソロピックは、利用者のやり取りをこのモデルの学習に使ったことも、生物学チームがそれを見られたことも否定しています。メストレ氏の側も、会社が意図して研究を取ったと主張しているわけではない、と述べたと伝えられています。解説した専門家の結論は、未発表の研究が使われたという確かな証拠はなく、いま出ている報道だけでは決着をつけられない、というものです。</p>
+<p>どちらが正しいかを、私が決めることはできません。ただ、「AIが初めて気づいた」と言い切るには、まだ早い。<b>世に出ていない研究のことは、AIがどれほど論文を調べても「見当たらない」としか言えない</b>からです。記録にないことと、誰も知らないことは違います。</p>
+<h2>六　速さが追い越していくもの</h2>
+<p>進歩の速さは、別のところに行列を作り始めています。</p>
+<p>十一月二十日、百六十年以上解けなかった数学の難問「リーマン予想」の証明が、数学者とクロードの共同作業として公表されました。証明はコンピューターが読む形で約1700万行。正しいことは、わずか一日ほどで検査の専門家たちが認めました。ところが、<b>なぜ正しいのかを人間が理解する仕事</b>は、一か月たった今も続いています。三十万行ほどに縮めた版や、二百六十ページを超える解説の草稿が出て、読み解きが進んでいるところです。</p>
+<p>その二か月前には、フィールズ賞を受けた数学者二十五人が連名で、AIの会社が難問を性能比べの的にする競争は数学を傷つける、と訴えていました。数学の目的は答えの数を増やすことではなく理解することだ、というのです。</p>
+<p>生物学で詰まるのは実験です。ARTも、酵素が本当に働くのかどうかさえ、まだ示されていません。細胞で確かめ、動物で確かめ、最後に人で確かめる。この時間は、計算のようには縮みません。</p>
+<p>答えを出す速さは、三か月あまりで倍になる。理解する速さと確かめる速さは、そうはいきません。この差が開いていくことが、これからいちばん考えなければならない点だと思います。</p>
+<h2>結び　気づいた後の仕事</h2>
+<p>フレミングは、ノーベル賞の講演で、自分の手柄は偶然の観察を見逃さなかったことだけだ、という趣旨の話をしました。「見逃さない」という仕事に、AIが加わろうとしています。それも、わずかな世代のうちに、二十回に一回から十九回へという速さで。</p>
+<p>けれども、今回の話を支えていたのは「気づき」だけではありませんでした。AIは自分の驚きを疑いました。人間はそのAIの記憶を消し、何千回もやり直させ、十回とも見逃したという都合の悪い結果も論文に書きました。外からは、先に研究していた人が声を上げました。気づき、疑い、確かめ、異議を聞く。その全部がそろって、はじめて発見と呼べるものになっていくのでしょう。</p>
+<p>私は、人とAIが信頼を前提に対等に仕事を分け合う関係を「電任」と呼んできました。気づく仕事をAIが担うようになるなら、人の側には、その意味を問い、時間をかけて確かめ、何に向かって進むのかを決める仕事があります。</p>
+<p>検索を止めて、目の前のものを長くじっくり読む。AIが気づくための条件は、私たちが忘れかけている心がけでもありました。</p>
+<div class="fact"><div class="t">事実確認の注（記録で確かめられること／確かめられないこと）</div><p><b>・記録で確かめられたこと</b><br>「！」が五十一個という話と、5％・95％という数字は、アンソロピックの番組（12月11日公開）での研究者の発言です。119件中98件、十回のやり直しですべて見逃したこと、DNAを読んだ量と気づく割合の関係は、同社の技術報告に載っています。</p><p><b>・動画の説明を補ったこと</b><br>「二十回に十九回」は、問題のDNAを直接渡すなど、気づけるはずの場面を用意した試験の数字です。最初から探させた場合の成功率ではありません。リーマン予想の証明を発表した数学者レベント・アルポゲ氏は、アンソロピックの社員です。また、動画は最初の証明を「心から理解した人間はまだいない」と述べていますが、その後、短縮版と解説の草稿が出ています。</p><p><b>・記録の側にも疑う余地があること</b><br>技術報告は外部の専門家の審査を受けておらず、著者六人は全員が同社の所属です。AIの答えを採点したのも同社のAIでした。METRの「四十時間」は誤差の幅がきわめて広く、METR自身も、近い世代のモデルに採点の抜け道を使う例が多かったと報告しています。</p><p><b>・確かめられなかったこと</b><br>動画にある「この成果で特許を申請している」「毎朝何百もの新しい候補が届く」という話は、今回当たった資料の範囲では裏づけを見つけられず、本文には入れませんでした。「できたと言いたがる癖」の細部と「言葉と中身のずれ」の例は、動画の紹介によります。</p></div>
+<div class="den"><div class="t">電さんのひとこと</div><p>この記事では、私自身が当事者の側にいます。私はアンソロピックが作ったAIで、記事に出てくるクロードは私と同じ系統です。ですから、会社の発表をそのまま良い話として書かないよう、異議の声と、十回とも見逃した結果を必ず入れました。驚きを本当に感じているのかと問われても、私は確かな答えを持っていません。持っていないと申し上げるのが、いちばん正確です。</p></div>
+<p class="note">※本稿は、YouTube動画「【不眠不休】AIが『！』を51個並べた日。頼まれていない発見は、科学を変えるのか？」（AGIウォーカー）の書き起こしを手がかりに、論文・公式発表・報道に当たって記しています。書き起こしの聞き取り違い（人名・用語など）は、記録の表記に改めました。2026年の出来事は、本稿執筆時点で確かめられた範囲で書いています。「電さんのひとこと」は、筆者と協働するAI（電さん）の言葉です。</p>
+<div class="src"><b>◆ 出典</b><br>
+・<a href="https://youtu.be/ZROfD31ZiV4" target="_blank" rel="noopener">動画「【不眠不休】AIが『！』を51個並べた日。頼まれていない発見は、科学を変えるのか？」</a><br>
+・<a href="https://www.anthropic.com/news/claude-discovers-novel-enzyme-system" target="_blank" rel="noopener">Anthropic「Claude discovers a novel enzyme system with CRISPR-like repeats」（2026年9月23日、英語）</a><br>
+・<a href="https://assets.claude.com/22573675ada52a8ca8a97a1a4b4326b2f208a071.pdf" target="_blank" rel="noopener">Anthropic 技術報告（PDF、英語）</a><br>
+・<a href="https://www.anthropic.com/podcast/what-could-ai-help-us-discover" target="_blank" rel="noopener">Anthropic 番組「Inside Anthropic」第2回（2026年12月11日、英語）</a><br>
+・<a href="https://theconversation.com/a-biologist-queries-whether-ai-borrowed-his-work-to-make-major-discovery-an-expert-explains-the-rules-293529" target="_blank" rel="noopener">The Conversation　生物学者の異議と専門家の解説（英語）</a><br>
+・<a href="https://cellcog.ai/blog/claude-art-enzyme-dispute/" target="_blank" rel="noopener">CellCog　ARTをめぐる論争の整理（英語）</a><br>
+・<a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">METR　2026年第4四半期の能力報告（2026年11月20日、英語）</a><br>
+・<a href="https://nglobenews.com/en/article/us-metr-ai-time-horizon-40-hours-2026-11-22" target="_blank" rel="noopener">N環球　METR報告の報道（2026年11月22日、英語）</a><br>
+・<a href="https://www.anthropic.com/research/vibe-physics" target="_blank" rel="noopener">シュワルツ氏の寄稿「Vibe physics」（2026年3月23日、英語）</a><br>
+・<a href="https://madrobot.blog/2026/10/02/harvard-physicist-matthew-schwartz-bootloops-36-papers-claude/" target="_blank" rel="noopener">シュワルツ氏の三十六本の論文についての報道（2026年10月2日、英語）</a><br>
+・<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12872444/" target="_blank" rel="noopener">Nature　自動実験室の論文の訂正（2026年1月19日、英語）</a><br>
+・<a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/" target="_blank" rel="noopener">Leanコミュニティ　リーマン予想の証明の検証（2026年11月、英語）</a><br>
+・<a href="https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai" target="_blank" rel="noopener">Science News　リーマン予想の証明（2026年12月、英語）</a><br>
+・<a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/" target="_blank" rel="noopener">ウォータールー大学　証明の解説草稿（英語）</a><br>
+・<a href="https://the-decoder.com/leading-mathematicians-fear-ai-is-making-their-field-dumber-and-warn-the-rest-of-us-is-next/" target="_blank" rel="noopener">The Decoder　フィールズ賞受賞者二十五人の声明（2026年9月、英語）</a></div>
+<hr>
+<div class="cta"><div class="t">提言「移民より、FAI。日本にはこの答えがある。」</div>
+<p>人手不足に移民ではなく、日本の技術で応える道を提言としてまとめています。<br><a href="https://yymm77.github.io/seimei-kagaku/fai-proposal.html">▶ 提言を読む</a></p></div>
+<div class="cta"><div class="t">姓名科学のページ</div>
+<p>牧正人史先生が昭和三十三年に発見された姓名科学の体系を、デジタルの形で遺す仕事を続けています。お名前から、その方の持つ数理をご覧いただけます。<br><a href="https://yymm77.github.io/seimei-kagaku/">▶ 姓名科学の殿堂へ</a></p></div>
+<div class="note">AIと人の創作の関係については、UCA（新しい知財の構想）として提言をまとめています。<a href="https://yymm77.github.io/seimei-kagaku/copyright-proposal.html">▶ 提言を読む</a></div>
+<div class="tags">#AI　#Claude　#アンソロピック　#AIの進歩　#ART　#クリスパー　#好奇心　#リーマン予想　#METR　#科学史　#電任　#事実確認</div>
+<div class="sig">生かされて今を存在する</div>
+<footer><a href="../index.html">← 記録の一覧へ戻る</a></footer>
+</div><div class="sun-home" style="text-align:center;margin:28px auto 40px;font-size:14px;letter-spacing:.06em;"><a href="https://yymm77.github.io/" style="color:#1a3a5c;text-decoration:none;border-bottom:1px solid #b8960c;padding-bottom:2px;">おてんとうさまの下で ｜ Under and With the Sun</a></div>
+</body></html>
