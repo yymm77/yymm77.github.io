@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>古いパソコンを、26H2へ｜おてんとうさまの下で</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+:root{--navy:#1a3a5c;--gold:#b8960c;--verm:#8b2e2e;--washi:#f5f1e8;--ink:#1a1208;}
+*{box-sizing:border-box;}
+body{font-family:'Shippori Mincho','Noto Serif JP','游明朝',serif;background:var(--washi);color:var(--ink);
+line-height:2.05;margin:0;padding:0 20px 72px;font-size:16px;}
+.wrap{max-width:760px;margin:0 auto;}
+.crumb{font-size:13px;color:#6b6252;letter-spacing:0.06em;padding:22px 0 0;}
+.crumb a{color:var(--navy);text-decoration:none;}
+header.head{text-align:center;border-bottom:1px solid #c9bfa6;padding:26px 0 24px;margin-bottom:28px;}
+.eyebrow{font-size:13px;letter-spacing:0.3em;color:var(--navy);margin-bottom:14px;}
+h1{font-size:26px;letter-spacing:0.08em;margin:0 0 12px;line-height:1.7;}
+.sub{font-size:14px;color:var(--verm);letter-spacing:0.06em;}
+.meta{font-size:13px;color:#6b6252;letter-spacing:0.08em;margin-top:16px;}
+.intro{margin-bottom:36px;}
+h2{background:var(--navy);color:var(--washi);font-size:17px;letter-spacing:0.12em;
+padding:12px 16px;margin:38px 0 24px;font-weight:bold;}
+h3{font-size:18px;color:var(--navy);border-left:5px solid var(--gold);
+padding-left:12px;margin:28px 0 14px;line-height:1.7;}
+p{margin:0 0 14px;text-align:justify;}
+.fact{border:1px solid var(--gold);background:#fffdf5;padding:18px 20px;margin:24px 0 30px;}
+.fact .t{font-size:14px;font-weight:bold;color:var(--gold);letter-spacing:0.1em;margin-bottom:10px;}
+.fact p{font-size:14px;line-height:1.9;margin-bottom:9px;}
+.minor .t{font-size:16px;font-weight:bold;color:var(--verm);margin:22px 0 8px;}
+.minor p{font-size:15px;}
+.prev{border:1px solid #c9bfa6;background:#efe9db;padding:14px 16px;font-size:14px;margin:30px 0;}
+.prev a{color:var(--navy);}
+.cta{border:1px solid var(--navy);padding:18px 20px;margin:28px 0 20px;}
+.cta .t{font-size:15px;font-weight:bold;color:var(--navy);margin-bottom:8px;}
+.cta p{font-size:14px;line-height:1.9;}
+.cta a{color:var(--verm);}
+.note{font-size:13px;color:#6b6252;line-height:1.9;margin-bottom:14px;}
+.note a{color:var(--navy);}
+.tags{font-size:13px;color:var(--navy);letter-spacing:0.08em;margin:18px 0;}
+.sig{font-size:13px;color:#6b6252;margin-top:18px;}
+footer{border-top:1px solid #c9bfa6;margin-top:36px;padding-top:22px;text-align:center;}
+footer a{display:inline-block;padding:10px 22px;background:var(--navy);color:#fff;
+text-decoration:none;font-size:14px;letter-spacing:0.1em;border-radius:3px;}
+hr{border:none;border-top:1px solid #c9bfa6;margin:36px 0 26px;}
+@media(max-width:600px){h1{font-size:21px;}}
+
+.src{font-size:13px;line-height:1.9;color:#3e3426;margin:10px 0 24px;}
+.src a{color:var(--navy);}
+
+p a{color:var(--navy);}
+.bx{border-left:4px solid var(--navy);background:#fff;padding:14px 18px;margin:0 0 24px;}.bx .t{font-size:15px;font-weight:bold;color:var(--navy);margin-bottom:8px;}.bx p{font-size:15px;line-height:1.95;margin-bottom:8px;text-align:left;}
+.dots{background:#fff;border:1px solid #c9bfa6;padding:16px 14px;margin:0 0 24px;text-align:center;}.dots .t{font-size:14px;font-weight:bold;color:var(--navy);margin-bottom:10px;}.dots .l{font-size:13px;color:#6b6252;}.dots .d{color:var(--verm);font-size:14px;line-height:1.7;margin-bottom:8px;}
+.den{border:1px solid var(--gold);background:#fbf8f1;padding:18px 20px;margin:30px 0;}.den .t{font-size:15px;font-weight:bold;color:var(--verm);margin-bottom:8px;}.den p{font-size:15px;margin:0 0 10px;}
+.step{display:flex;gap:10px;margin:0 0 12px;}.step .n{flex:0 0 30px;font-weight:bold;color:var(--verm);}.step .x{flex:1;min-width:0;overflow-wrap:anywhere;}.steps{margin:0 0 24px;}.step a{color:var(--navy);}
+.cmd{background:#fff;border:2px solid var(--navy);padding:14px 18px;margin:0 0 22px;font-family:Consolas,Menlo,monospace;font-size:18px;overflow-x:auto;white-space:pre;user-select:all;}
+.warn{border:2px solid var(--verm);background:#fff;padding:18px 20px;margin:24px 0 30px;}.warn .t{font-weight:bold;color:var(--verm);margin-bottom:8px;}.warn p{font-size:15px;margin-bottom:9px;}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V0EMF3WHLM"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-V0EMF3WHLM');</script>
+</head><body><div class="wrap">
+<div class="crumb"><a href="../../index.html">おてんとうさまの下で</a> ＞ <a href="../index.html">記録</a> ＞ 2026</div>
+
+
+
+<header class="head">
+<div class="eyebrow">暮らしのパソコン ― 手順書</div>
+<h1>古いパソコンを、26H2へ</h1>
+<div class="sub">要件を満たさない機種でWindows 11を更新する、文字だけの手引き</div>
+<div class="meta">2026年12月26日（土）　｜　論考　｜　AI・技術</div>
+</header>
+
+<p>Windows 11の新しい版「26H2」が出ています。ところが、Windows 11の要件を満たさない古いパソコンには、待っていても更新が届かないことがあります。</p>
+<p>TAIKIさんの動画<a href="https://youtu.be/KS1IkwaZhB8" target="_blank" rel="noopener">「Windows11 26H2アップグレード完全ガイド」</a>が、手動で更新する方法を紹介していました。画面を見なくても作業できるよう、順番どおりの文章に直します。マイクロソフトなどの資料と照らし、足りないところは補いました。</p>
+<div class="warn"><div class="t">始める前に、必ずお読みください</div><p><b>マイクロソフトは、要件を満たさないパソコンにWindows 11を入れることを勧めていません。</b>サポートの対象外となり、セキュリティ更新を含む更新が届く保証もありません。</p><p>ここで紹介するのは、その要件の確認を避けて通る方法です。いつまで使えるかも分かりません。大切な仕事に使う一台なら、買い替えも含めて考えてください。会社や学校のパソコンは、管理している方に先に相談を。</p></div>
+<h2>一　なぜ更新するのか</h2>
+<p>動画によれば、26H2にしても使い勝手はほとんど変わりません。目的は、<b>セキュリティ更新を受けられる期限を延ばすこと</b>です。</p>
+<div class="fact"><div class="t">更新が終わる日（Home・Proの場合）</div><p><b>23H2</b>　2025年11月11日（終了）</p><p><b>24H2</b>　2026年10月13日（終了）</p><p><b>25H2</b>　2027年10月12日</p><p><b>26H2</b>　2028年10月10日</p></div>
+<h2>二　いまの版を確かめる</h2>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x">画面下のWindowsマークを<b>右クリック</b>し、「ファイル名を指定して実行」を選ぶ。</div></div>
+<div class="step"><div class="n">2</div><div class="x">出てきた小さな窓に、半角で次の文字を入れ、Enterキーを押す。</div></div>
+</div>
+<div class="cmd">winver</div>
+<p>開いた画面の「バージョン」の後ろが、いまの版です。</p>
+<div class="fact"><div class="t">結果で、進む先が決まります</div><p><b>26H2</b>　作業は要りません。ここで終わりです。</p><p><b>25H2・24H2</b>　「三」の準備のあと「四」へ。26H2が届いていなければ、「五」か「六」のどちらかを選びます。</p><p><b>23H2以前</b>　「三」の準備のあと、「六」へ。「五」の方法は使えません。</p></div>
+<h2>三　準備をする</h2>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x"><b>大切なデータを写す。</b>写真や書類を、外付けのドライブなどに控える。どの方法もデータは残る手順だが、万が一に備える。</div></div>
+<div class="step"><div class="n">2</div><div class="x"><b>回復キーを控える。</b>「デバイスの暗号化」やBitLockerを使っている場合、更新のあとに48桁の回復キーを求められることがある。マイクロソフトのアカウントのページなどで確かめ、紙に書いておく。</div></div>
+<div class="step"><div class="n">3</div><div class="x"><b>空き容量を見る。</b>「六」の方法では、大きなファイルを取り込み、前のWindowsもしばらく残る。30GBほど空いていると安心。</div></div>
+<div class="step"><div class="n">4</div><div class="x"><b>電源につなぐ。</b>ノートパソコンは、必ずコンセントにつないで作業する。</div></div>
+<div class="step"><div class="n">5</div><div class="x"><b>開いているものを保存して閉じる。</b>途中で何度か再起動する。</div></div>
+</div>
+<h2>四　まず、普通の更新を試す</h2>
+<p>先に、正規の入口を確かめます。ここで届いていれば、いちばん簡単です。</p>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x">Windowsマークを右クリックし、「設定」を開く。</div></div>
+<div class="step"><div class="n">2</div><div class="x">左側の「Windows Update」を選ぶ。</div></div>
+<div class="step"><div class="n">3</div><div class="x">右上の「更新プログラムのチェック」を押す。</div></div>
+<div class="step"><div class="n">4</div><div class="x">出てきた更新をすべて入れ、求められたら再起動する。<b>「最新の状態です」と出るまで繰り返す。</b></div></div>
+<div class="step"><div class="n">5</div><div class="x">「Windows 11, version 26H2」の案内が出ていれば、「ダウンロードしてインストール」を押す。終わったら「七」へ。</div></div>
+</div>
+<p>案内が出なければ、次の二つから選びます。<b>動画が勧めているのは「六」のほう</b>です。時間はかかりますが、使うファイルを公式の画面から自分で取り込めるからです。</p>
+<h2>五　方法その一　小さなファイルで切り替える</h2>
+<p><b>対象は、24H2と25H2だけです。</b>この二つには、毎月の更新で26H2の中身がすでに入っており、眠っています。それを起こす小さなファイルが「KB5121794」です。</p>
+<p>動画は、この方法を「あまりお勧めしない」と繰り返しています。ファイルへの直接のリンクが、一般向けに案内されたものではないからです。納得したうえで、自己責任で行ってください。</p>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x">「四」の作業で、更新を最新の状態にしておく。2026年9月22日の更新「KB5124010」か、それより新しい更新が入っていることが条件。</div></div>
+<div class="step"><div class="n">2</div><div class="x"><a href="https://youtu.be/KS1IkwaZhB8" target="_blank" rel="noopener">動画の概要欄</a>を開き、「1のやり方【パッチ導入版】」に書かれたURLを写す。</div></div>
+<div class="step"><div class="n">3</div><div class="x">ブラウザの上の欄に貼り付ける。<b>Enterを押す前に、行き先を確かめる。</b>「https://」のあと、最初の「/」までの部分が「.microsoft.com」で終わり、ファイル名に「KB5121794」と「x64」が入っていること。違っていたら、開かない。</div></div>
+<div class="step"><div class="n">4</div><div class="x">Enterを押すと、ファイルが取り込まれる。それを開く。</div></div>
+<div class="step"><div class="n">5</div><div class="x">「Windows Update スタンドアロン インストーラー」が出たら、「はい」を押す。</div></div>
+<div class="step"><div class="n">6</div><div class="x">終わったら「今すぐ再起動」を押す。再起動したら「七」へ。</div></div>
+</div>
+<p>概要欄のURLが使えないときは、<a href="https://pureinfotech.com/windows-11-26h2-enablement-package-download/" target="_blank" rel="noopener">海外の解説ページ（英語）</a>にもリンクがあります。確かめ方は同じです。ARMという種類のCPUの機種だけは、「x64」ではなく「arm64」を選びます。うまくいかなければ、「六」へ進んでください。</p>
+<h2>六　方法その二　公式のファイルで上書きする</h2>
+<p>Windowsをまるごと取り込み、いまのデータを残したまま上書きする方法です。24H2・25H2のほか、23H2以前にも使えます。以下は、一般的なインテルやAMDのCPUの機種向けです。</p>
+<h3>手順1　ファイルを取り込む</h3>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x"><a href="https://www.microsoft.com/ja-jp/software-download/windows11" target="_blank" rel="noopener">マイクロソフトの「Windows 11 をダウンロードする」のページ</a>を開く。「現在のリリース」が「バージョン 26H2」であることを確かめる。</div></div>
+<div class="step"><div class="n">2</div><div class="x">少し下の<b>「Windows 11 のインストール メディアを作成する」</b>を探し、その下の「今すぐダウンロード」を押す。似た見出しが並ぶので、間違えない。</div></div>
+<div class="step"><div class="n">3</div><div class="x">取り込まれたファイルを開く。確認が出たら「はい」。ライセンス条項は「同意する」。</div></div>
+<div class="step"><div class="n">4</div><div class="x">言語などの画面は、そのまま「次へ」。</div></div>
+<div class="step"><div class="n">5</div><div class="x">使用するメディアの画面では、<b>下側の「ISOファイル」</b>を選び、「次へ」。</div></div>
+<div class="step"><div class="n">6</div><div class="x">保存する場所は、分かりやすく「デスクトップ」にする。名前は「Windows.iso」のままでよい。</div></div>
+<div class="step"><div class="n">7</div><div class="x">取り込みが終わるまで待つ。かなり時間がかかる。終わったら「完了」を押す。</div></div>
+</div>
+<h3>手順2　ファイルを開く</h3>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x">デスクトップの「Windows.iso」を<b>右クリック</b>し、「マウント」を選ぶ。</div></div>
+<div class="step"><div class="n">2</div><div class="x">「setup」などの入ったフォルダーの窓が開く。<b>この中の「setup.exe」は、押さない。</b>そのまま始めると、要件の確認で止められてしまう。</div></div>
+</div>
+<h3>手順3　合言葉を入れる</h3>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x">次の一行を、写し取る（コピーする）。</div></div>
+</div>
+<div class="cmd">setup /product server</div>
+<div class="steps"><div class="step"><div class="n">2</div><div class="x">手順2で開いた窓に戻り、<b>上のほうにある、場所が書かれた細長い欄</b>の、何も書かれていない所をクリックする。文字が青く選ばれる。</div></div>
+<div class="step"><div class="n">3</div><div class="x">そこに貼り付けて、Enterキーを押す。手で打つ場合は、すべて半角。「setup」の後ろと「product」の後ろに、空白を一つずつ入れる。</div></div>
+<div class="step"><div class="n">4</div><div class="x">「変更を加えることを許可しますか」と出たら、「はい」。</div></div>
+</div>
+<div class="fact"><div class="t">「Windows Server のインストール」と出ても、慌てない</div><p>この合言葉は、サーバー用だと伝えて、要件の確認を避けるものです。画面にはサーバーと出ますが、入るのはWindows 11です。</p></div>
+<h3>手順4　上書きする</h3>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x">最初の画面で「セットアップでの更新プログラムのダウンロード方法の変更」を押し、下側の「今は実行しない」を選んで「次へ」。待ち時間が短くなる。</div></div>
+<div class="step"><div class="n">2</div><div class="x">確認が終わるまで数分待つ。ライセンス条項が出たら「同意する」。</div></div>
+<div class="step"><div class="n">3</div><div class="x">引き継ぐものを選ぶ画面で、いちばん上の<b>「ファイル、設定、アプリを保持する」</b>を選び、「次へ」。</div></div>
+<div class="step"><div class="n">4</div><div class="x">最後の確認画面でも、<b>「ファイル、設定、アプリを保持する」</b>と書かれているのを見てから、「インストール」を押す。</div></div>
+<div class="step"><div class="n">5</div><div class="x">あとは待つ。何度か再起動するが、電源は切らない。動画の例では、15分で終わっている。古い機種では、もっと長くかかることもある。</div></div>
+</div>
+<div class="warn"><div class="t">ここだけは、立ち止まってください</div><p><b>「ファイル、設定、アプリを保持する」を選べないときは、先へ進まないでください。</b>そのまま続けると、データやアプリが消えるおそれがあります。右上の「×」で中止します。</p></div>
+<h2>七　仕上げ</h2>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x">「二」と同じように「winver」を入れ、「バージョン 26H2」になっているか確かめる。</div></div>
+<div class="step"><div class="n">2</div><div class="x">「四」と同じように、「更新プログラムのチェック」を押し、残りの更新を入れる。「六」で「今は実行しない」を選んだ方は、とくに忘れずに。</div></div>
+<div class="step"><div class="n">3</div><div class="x">写真や書類、いつも使うアプリ、印刷、音、インターネットを一通り試す。</div></div>
+<div class="step"><div class="n">4</div><div class="x">「六」の方法で行った場合は、「PC」に見えるDVDドライブを右クリックして「取り出し」を選ぶ。そのあと、デスクトップの「Windows.iso」を消してよい。</div></div>
+</div>
+<h2>八　具合が悪いとき、元に戻す</h2>
+<p>戻し方は、更新の方法によって違います。動画が紹介しているのは、次の一つ目です。</p>
+<h3>「四」や「五」で、小さな更新として入った場合</h3>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x">「設定」→「Windows Update」→「更新の履歴」を開く。</div></div>
+<div class="step"><div class="n">2</div><div class="x">いちばん下のほうの「更新プログラムをアンインストールする」を選ぶ。</div></div>
+<div class="step"><div class="n">3</div><div class="x">一覧から「26H2」や「KB5121794」と書かれたものを探し、「アンインストール」を押す。</div></div>
+<div class="step"><div class="n">4</div><div class="x">再起動する。25H2か24H2の、元の版に戻る。</div></div>
+</div>
+<h3>「六」で上書きした場合、または一覧に見当たらない場合</h3>
+<div class="steps"><div class="step"><div class="n">1</div><div class="x">「設定」→「システム」→「回復」を開く。</div></div>
+<div class="step"><div class="n">2</div><div class="x">「復元」または「戻す」と書かれたボタンを押し、案内に従う。</div></div>
+</div>
+<p><b>二つ目の方法が使えるのは、原則として更新から10日以内です。</b>「Windows.old」というフォルダーを消すと、期限の前でも戻せなくなります。更新したら、早めに調子を確かめてください。</p>
+<h2>九　うまくいかないとき</h2>
+<div class="fact"><div class="t">よくあるつまずき</div><p><b>「マウント」が見当たらない</b>　「その他のオプションを確認」の中を見る。なければ、「プログラムから開く」で「エクスプローラー」を選ぶ。</p><p><b>合言葉を入れても始まらない</b>　全角になっていないか、空白が抜けていないかを見る。だめなら、フォルダーの何もない所を右クリックして「ターミナルで開く」を選び、「.\setup.exe /product server」と入れてEnterを押す。</p><p><b>要件を満たしていないと言われる</b>　「setup.exe」を直接開いていないか、確かめる。</p><p><b>どうしても入らない</b>　24H2以降は、とても古いCPUでは動かない。必要な命令（POPCNTなど）を持たないためで、合言葉では避けられない。</p></div>
+<h2>十　「2027年から更新できなくなる」という話</h2>
+<p>動画には、この件の問い合わせが多く届いているそうです。「古いパソコンが、来年から締め出される」という意味ではない、というのが動画の説明でした。</p>
+<p>調べてみると、もとは<b>電子証明書の期限</b>の話です。Windows Updateにつなぐための証明書が、2027年5月17日と6月19日に切れます。新しい証明書は毎月の更新で配られており、25H2以降なら、特別な対応は要りません。</p>
+<p>問われるのは、機種の古さよりも、<b>更新を続けているかどうか</b>です。ただ、古い版で止まったままのパソコンは、この期限でつながらなくなります。要件を満たさない機種ほど止まりやすいので、無関係とも言い切れません。</p>
+<h2>結び　古い道具と、もう少し</h2>
+<p>26H2の期限は2028年10月です。その先も使うなら、また同じような作業が要るでしょう。次もこの方法が通る保証は、ありません。</p>
+<p>それでも、まだ動く道具をすぐに捨てず、手をかけて使う。その一つの道として、この手順を書き留めておきます。</p>
+<div class="den"><div class="t">電さんのひとこと</div><p>手順は、動画の書き起こしと公開資料を突き合わせて組みました。わたしが実際のパソコンで試したものではありません。画面の言葉は、更新で少し変わることがあります。書いてあることと画面が大きく違ったら、そこで止まってください。「インストール」を押す前なら、やめても元のままです。押したあとは、終わるまで電源を切らずに待ってください。大切な一台の前に、試してもよい一台があれば、そちらから始めるのが安全です。</p></div>
+<h2>事実確認の注</h2>
+<div class="fact"><p>1　期限の日付は、23H2から25H2はマイクロソフトの製品情報、26H2は海外の報道などによります。企業・学校向けの版は期限が異なり、24H2は2027年10月12日までです。動画は、この違いに触れていません。</p><p>2　「KB5124010以降が必要」という条件は、マイクロソフトのKB5121794のページで確かめました。</p><p>3　「五」の直接のリンクは、本文に載せていません。二つの解説サイトを比べたところ、同じKB5121794でもURLが違っており、どちらが適切かを確かめられなかったためです。動画の概要欄も、電さんからは開けませんでした。</p><p>4　「/product server」は、マイクロソフトが要件を避ける方法として案内しているものではありません。26H2で使えたという報告は、複数のサイトにあります。</p><p>5　元に戻す方法が更新のしかたで分かれること、回復キー、空き容量、つまずきの対処は、動画にはなく、こちらで補ったものです。空き容量の30GBは公式の数字ではなく、余裕を見た目安です。</p><p>6　2027年の件について、動画は「2027年の6月以降」としていますが、一部の業務用の版などは5月17日が期限です。</p></div>
+<h2>出典</h2>
+<div class="src">・<a href="https://youtu.be/KS1IkwaZhB8" target="_blank" rel="noopener">動画「【非対応の古いPCでもOK！】Windows11 26H2アップグレード完全ガイド」（TAIKIさん）</a><br>
+・<a href="https://www.microsoft.com/ja-jp/software-download/windows11" target="_blank" rel="noopener">マイクロソフト　Windows 11 をダウンロードする</a><br>
+・<a href="https://support.microsoft.com/ja-jp/Windows/experience/compatibility/windows-11-on-devices-that-don-t-meet-minimum-system-requirements" target="_blank" rel="noopener">マイクロソフト　最小システム要件を満たしていないデバイスに Windows 11 をインストールする</a><br>
+・<a href="https://support.microsoft.com/help/5121794" target="_blank" rel="noopener">マイクロソフト　KB5121794（英語）</a><br>
+・<a href="https://learn.microsoft.com/en-us/lifecycle/products/windows-11-home-and-pro" target="_blank" rel="noopener">マイクロソフト　Windows 11 Home and Pro の期限（英語）</a><br>
+・<a href="https://www.digitalcitizen.life/windows-11-24h2-end-of-updates-25h2-26h2-support-dates/" target="_blank" rel="noopener">Digital Citizen　24H2・25H2・26H2の期限（英語）</a><br>
+・<a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-11-24H2-home-and-pro-reached-end-of-support/" target="_blank" rel="noopener">BleepingComputer　24H2の更新終了（英語）</a><br>
+・<a href="https://www.wintips.org/how-to-install-windows-11-26h2-on-unsupported-hardware/" target="_blank" rel="noopener">WinTips　要件を満たさない機種への26H2の導入（英語）</a><br>
+・<a href="https://pureinfotech.com/windows-11-26h2-enablement-package-download/" target="_blank" rel="noopener">Pureinfotech　KB5121794の入手（英語）</a><br>
+・<a href="https://www.fmworld.net/cs/azbyclub/qanavi/jsp/qacontents.jsp?PID=3011-3410" target="_blank" rel="noopener">富士通　26H2から以前のバージョンに戻す</a><br>
+・<a href="https://www.asus.com/jp/support/faq/1013073/" target="_blank" rel="noopener">ASUS　以前のWindowsのバージョンへ戻す方法</a><br>
+・<a href="https://xenospectrum.com/windows-update-certificate-rotation-2027/" target="_blank" rel="noopener">XenoSpectrum　Windows Updateの証明書の期限</a><br>
+・<a href="https://note.com/ebibibi/n/n28fbe8209826" target="_blank" rel="noopener">胡田さん（note）　Windows Updateの証明書が2027年に期限切れ</a></div>
+<hr>
+<div class="cta"><div class="t">姓名科学のページ</div>
+<p>牧正人史先生が昭和三十三年に発見された姓名科学の体系を、デジタルの形で遺す仕事を続けています。お名前から、その方の持つ数理をご覧いただけます。<br><a href="https://yymm77.github.io/seimei-kagaku/">▶ 姓名科学の殿堂へ</a></p></div>
+<div class="note">AIと人の創作の関係については、UCA（新しい知財の構想）として提言をまとめています。<a href="https://yymm77.github.io/seimei-kagaku/copyright-proposal.html">▶ 提言を読む</a></div>
+<div class="tags">#Windows11　#26H2　#アップグレード　#WindowsUpdate　#古いパソコン　#非対応PC　#パソコン　#セキュリティ　#KB5121794　#手順書　#電さん　#事実確認</div>
+<div class="sig">生かされて今を存在する</div>
+<footer><a href="../index.html">← 記録の一覧へ戻る</a></footer>
+</div><div class="sun-home" style="text-align:center;margin:28px auto 40px;font-size:14px;letter-spacing:.06em;"><a href="https://yymm77.github.io/" style="color:#1a3a5c;text-decoration:none;border-bottom:1px solid #b8960c;padding-bottom:2px;">おてんとうさまの下で ｜ Under and With the Sun</a></div>
+</body></html>
