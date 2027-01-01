@@ -2,8 +2,10 @@
 """サイトマップ（sitemap.xml）を作り直す道具。
 使い方：リポジトリの一番上で  python3 _tools/make_sitemap.py
 ・玄関（index.html）からリンクでたどれるページを集める
+・玄関からリンクのない入口（EXTRA に書いたもの）も、たどり始めの場所に加える
 ・noindex の付いたページは載せない
-・記録サイトでは kiroku/2026/articles.json の記事も載せ、記事の日付を更新日にする
+・前のサイトマップにあったページは更新日を引き継ぎ、抜けたページがあれば知らせる
+・記録サイトでは kiroku/ の各年の articles.json の記事も載せ、記事の日付を更新日にする
 """
 import re, os, html, json, glob
 from urllib.parse import urljoin, urlparse, unquote, quote
@@ -17,7 +19,19 @@ BP = urlparse(BASE).path
 def is_noindex(t):
     return re.search(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', t, re.I)
 
-seen, queue, pages = set(), ['index.html'], {}
+# 玄関からリンクされていない入口。新しく増えたら、ここに書き足す
+EXTRA = ['sakuin/index.html', 'watabo/index.html']
+EXTRA += sorted(os.path.relpath(p, ROOT).replace(os.sep, '/')
+                for p in glob.glob(os.path.join(ROOT, 'sakuin', '*', 'index.html')))
+
+# 前のサイトマップ（更新日の引き継ぎと、抜けの確認に使う）
+OUT = os.path.join(ROOT, 'sitemap.xml')
+old = {}
+if os.path.isfile(OUT):
+    for m in re.finditer(r'<loc>(.*?)</loc>(?:<lastmod>(.*?)</lastmod>)?', open(OUT, encoding='utf-8').read()):
+        old[html.unescape(m[1])] = m[2]
+
+seen, queue, pages = set(), ['index.html'] + EXTRA, {}
 while queue:
     rel = queue.pop(0)
     if rel in seen: continue
@@ -49,11 +63,18 @@ def url(rel):
     elif rel.endswith('/index.html'): rel = rel[:-len('index.html')]
     return BASE + quote(rel)
 
+for rel in pages:
+    pages[rel] = pages[rel] or old.get(url(rel))
+
 lines = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for rel in sorted(pages, key=lambda r: (r != 'index.html', r)):
     lines.append('  <url><loc>%s</loc>%s</url>' % (escape(url(rel)),
                  f'<lastmod>{pages[rel]}</lastmod>' if pages[rel] else ''))
 lines.append('</urlset>')
-open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+open(OUT, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 print(f'sitemap.xml：{len(pages)}ページ')
+lost = sorted(set(old) - {url(r) for r in pages})
+if lost:
+    print(f'注意：前回あったのに抜けたページが {len(lost)}件あります')
+    print('\n'.join('・' + u for u in lost))
